@@ -1,0 +1,151 @@
+member_id,city,plan,age,sessions_per_week,avg_minutes,months_active,renewed
+FM7000,Hyderabad,Quarterly,46,2.6,56,9,No
+FM7001,Hyderabad,Annual Offer,44,0.7,46,4,No
+FM7002,Hyderabad,Quarterly,40,3.5,53,6,Yes
+FM7003,Hyderabad,Annual Offer,51,2.5,47,5,No
+FM7004,Pune,Monthly,44,2.7,55,8,No
+FM7005,Pune,Monthly,51,2.6,68,9,Yes
+FM7006,Pune,Quarterly,21,2.0,47,7,No
+FM7007,Pune,Quarterly,44,2.9,51,4,Yes
+FM7008,Bengaluru,Annual Offer,46,3.1,57,9,No
+FM7009,Pune,Monthly,48,3.4,54,11,Yes
+FM7010,Pune,Monthly,52,2.4,37,7,Yes
+FM7011,Pune,Quarterly,50,4.0,50,9,Yes
+FM7012,Pune,Quarterly,27,3.5,72,8,Yes
+FM7013,Pune,Quarterly,45,3.1,40,7,Yes
+FM7014,Hyderabad,Annual Offer,34,1.2,45,1,No
+FM7015,Pune,Quarterly,29,1.7,54,7,No
+FM7016,Hyderabad,Monthly,42,1.8,73,6,No
+FM7017,Hyderabad,Quarterly,47,3.1,59,9,Yes
+FM7018,Hyderabad,Quarterly,29,2.4,55,7,No
+FM7019,Pune,Annual Offer,35,2.4,65,9,No
+FM7020,Bengaluru,Annual Offer,48,1.9,40,9,Yes
+FM7021,Bengaluru,Quarterly,49,2.1,36,10,No
+FM7022,Hyderabad,Monthly,32,3.7,41,10,Yes
+FM7023,Pune,Annual Offer,42,1.6,47,5,Yes
+FM7024,Hyderabad,Annual Offer,32,1.7,39,3,No
+FM7025,Hyderabad,Monthly,48,1.6,48,5,No
+FM7026,Hyderabad,Annual Offer,42,0.8,75,2,No
+FM7027,Hyderabad,Quarterly,46,4.4,64,13,Yes
+FM7028,Bengaluru,Monthly,22,3.3,55,5,Yes
+FM7029,Bengaluru,Annual Offer,31,2.5,60,8,No
+FM7030,Hyderabad,Monthly,38,4.1,41,10,Yes
+FM7031,Hyderabad,Annual Offer,24,1.7,59,2,No
+FM7032,Hyderabad,Annual Offer,31,0.4,40,1,No
+FM7033,Hyderabad,Quarterly,25,2.8,39,9,No
+FM7034,Bengaluru,Quarterly,24,4.2,64,14,Yes
+FM7035,Hyderabad,Monthly,29,2.2,62,6,No
+FM7036,Bengaluru,Quarterly,46,2.9,35,11,Yes
+FM7037,Hyderabad,Annual Offer,19,2.4,41,11,No
+FM7038,Hyderabad,Quarterly,48,3.4,44,9,Yes
+FM7039,Bengaluru,Monthly,34,4.3,61,12,Yes
+FM7040,Bengaluru,Monthly,30,4.2,63,13,Yes
+FM7041,Hyderabad,Monthly,47,2.5,56,8,No
+FM7042,Pune,Annual Offer,31,0.2,61,1,No
+FM7043,Bengaluru,Monthly,41,2.5,64,6,Yes
+FM7044,Pune,Quarterly,39,3.0,35,10,Yes
+FM7045,Bengaluru,Annual Offer,39,2.3,60,8,Yes
+FM7046,Hyderabad,Annual Offer,38,1.8,59,3,No
+FM7047,Bengaluru,Annual Offer,47,2.1,75,5,Yes
+FM7048,Hyderabad,Monthly,22,2.5,42,6,No
+FM7049,Bengaluru,Monthly,50,0.5,43,1,No
+FM7050,Bengaluru,Quarterly,19,3.9,64,14,Yes
+FM7051,Hyderabad,Annual Offer,23,0.5,41,1,No
+FM7052,Hyderabad,Annual Offer,27,2.9,48,10,No
+FM7053,Bengaluru,Annual Offer,26,2.6,74,9,Yes
+FM7054,Bengaluru,Annual Offer,25,0.7,55,1,No
+FM7055,Hyderabad,Quarterly,21,3.4,58,8,Yes
+FM7056,Pune,Annual Offer,26,0.9,70,2,No
+FM7057,Hyderabad,Annual Offer,42,0.3,56,1,No
+FM7058,Hyderabad,Monthly,41,2.7,68,7,Yes
+FM7059,Hyderabad,Annual Offer,20,1.4,40,1,Yes
+FM7060,Pune,Annual Offer,30,1.5,50,7,Yes
+FM7061,Pune,Monthly,21,2.8,68,9,Yes
+FM7062,Pune,Monthly,39,3.4,47,14,Yes
+FM7063,Pune,Monthly,40,3.5,35,11,Yes
+FM7064,Hyderabad,Quarterly,43,5.1,68,16,Yes
+FM7065,Pune,Quarterly,51,4.0,35,10,Yes
+FM7066,Hyderabad,Quarterly,29,1.9,46,10,No
+FM7067,Pune,Monthly,30,2.6,42,7,Yes
+FM7068,Bengaluru,Annual Offer,43,3.6,51,10,Yes
+FM7069,Hyderabad,Annual Offer,32,2.0,71,8,No
+FM7070,Pune,Annual Offer,50,1.7,42,7,No
+FM7071,Pune,Annual Offer,52,3.9,44,12,Yes
+FM7072,Bengaluru,Monthly,25,3.5,45,11,Yes
+FM7073,Pune,Annual Offer,19,2.8,55,13,Yes
+FM7074,Pune,Monthly,24,4.0,75,12,Yes
+FM7075,Hyderabad,Annual Offer,43,2.4,42,3,No
+FM7076,Pune,Quarterly,20,4.0,38,6,No
+FM7077,Pune,Annual Offer,35,5.0,48,13,Yes
+FM7078,Bengaluru,Annual Offer,19,2.6,61,5,Yes
+FM7079,Bengaluru,Annual Offer,41,5.4,64,10,Yes
+FM7080,Pune,Annual Offer,32,1.5,53,1,No
+FM7081,Bengaluru,Annual Offer,38,1.4,47,1,No
+FM7082,Pune,Annual Offer,43,3.3,43,14,Yes
+FM7083,Pune,Quarterly,42,3.8,46,7,No
+FM7084,Bengaluru,Quarterly,32,3.4,64,13,Yes
+FM7085,Pune,Annual Offer,32,1.0,43,2,No
+FM7086,Hyderabad,Quarterly,23,3.4,70,11,Yes
+FM7087,Hyderabad,Annual Offer,25,0.2,54,1,No
+FM7088,Bengaluru,Monthly,43,4.1,73,12,Yes
+FM7089,Pune,Annual Offer,34,2.0,52,5,No
+FM7090,Pune,Annual Offer,30,0.2,60,1,No
+FM7091,Hyderabad,Annual Offer,40,1.5,56,1,No
+FM7092,Hyderabad,Monthly,31,2.1,59,5,No
+FM7093,Hyderabad,Annual Offer,41,2.5,64,7,Yes
+FM7094,Pune,Annual Offer,23,2.7,60,8,Yes
+FM7095,Bengaluru,Monthly,22,3.5,52,14,Yes
+FM7096,Bengaluru,Monthly,27,3.4,75,11,Yes
+FM7097,Pune,Annual Offer,31,1.6,65,6,Yes
+FM7098,Hyderabad,Annual Offer,48,1.7,51,5,No
+FM7099,Pune,Quarterly,27,3.3,35,11,Yes
+FM7100,Bengaluru,Quarterly,35,3.6,37,14,Yes
+FM7101,Bengaluru,Annual Offer,48,0.2,64,1,No
+FM7102,Hyderabad,Annual Offer,28,3.5,71,8,No
+FM7103,Pune,Quarterly,22,2.8,38,9,Yes
+FM7104,Pune,Quarterly,51,1.9,58,11,No
+FM7105,Hyderabad,Annual Offer,50,4.0,35,11,Yes
+FM7106,Bengaluru,Monthly,33,3.1,71,6,Yes
+FM7107,Bengaluru,Quarterly,52,2.6,46,6,Yes
+FM7108,Pune,Monthly,52,4.9,72,13,Yes
+FM7109,Bengaluru,Monthly,22,3.3,64,8,No
+FM7110,Bengaluru,Quarterly,31,3.4,63,8,No
+FM7111,Bengaluru,Quarterly,52,1.4,56,5,No
+FM7112,Hyderabad,Monthly,23,3.3,46,8,Yes
+FM7113,Hyderabad,Monthly,30,2.4,39,7,No
+FM7114,Bengaluru,Monthly,51,2.1,38,9,Yes
+FM7115,Bengaluru,Annual Offer,27,2.4,57,5,No
+FM7116,Pune,Quarterly,34,0.9,57,1,No
+FM7117,Hyderabad,Annual Offer,40,3.8,70,14,Yes
+FM7118,Pune,Quarterly,30,1.9,63,2,No
+FM7119,Pune,Annual Offer,36,0.7,38,1,No
+FM7120,Pune,Annual Offer,51,0.2,59,1,No
+FM7121,Hyderabad,Monthly,19,4.7,69,15,Yes
+FM7122,Pune,Annual Offer,46,0.8,36,6,No
+FM7123,Hyderabad,Monthly,19,2.6,57,12,Yes
+FM7124,Pune,Annual Offer,20,1.1,65,1,No
+FM7125,Bengaluru,Quarterly,51,1.2,39,1,No
+FM7126,Pune,Monthly,44,5.0,52,12,Yes
+FM7127,Hyderabad,Monthly,49,3.3,38,10,Yes
+FM7128,Pune,Monthly,36,2.8,69,8,Yes
+FM7129,Hyderabad,Monthly,49,5.0,45,13,Yes
+FM7130,Hyderabad,Quarterly,32,4.7,40,12,Yes
+FM7131,Hyderabad,Monthly,23,2.9,54,5,No
+FM7132,Hyderabad,Quarterly,36,2.9,63,8,No
+FM7133,Hyderabad,Annual Offer,28,1.5,39,2,No
+FM7134,Pune,Annual Offer,19,1.7,43,6,No
+FM7135,Hyderabad,Quarterly,33,3.1,60,12,No
+FM7136,Hyderabad,Monthly,28,5.6,72,16,Yes
+FM7137,Bengaluru,Annual Offer,39,4.6,39,15,Yes
+FM7138,Hyderabad,Annual Offer,36,0.3,42,1,No
+FM7139,Hyderabad,Annual Offer,46,2.2,47,7,Yes
+FM7140,Pune,Quarterly,51,4.0,61,11,Yes
+FM7141,Pune,Annual Offer,32,2.0,69,5,No
+FM7142,Pune,Annual Offer,47,4.2,35,14,Yes
+FM7143,Hyderabad,Annual Offer,30,2.2,62,10,Yes
+FM7144,Hyderabad,Annual Offer,50,0.7,73,1,No
+FM7145,Bengaluru,Annual Offer,40,4.1,58,13,Yes
+FM7146,Bengaluru,Monthly,23,2.5,36,5,Yes
+FM7147,Bengaluru,Annual Offer,32,2.3,70,7,No
+FM7148,Hyderabad,Annual Offer,46,1.1,45,4,No
+FM7149,Pune,Annual Offer,21,1.7,38,6,No
