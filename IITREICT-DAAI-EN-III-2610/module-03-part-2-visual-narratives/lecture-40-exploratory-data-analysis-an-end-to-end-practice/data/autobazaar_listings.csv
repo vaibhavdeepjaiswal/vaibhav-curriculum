@@ -1,0 +1,151 @@
+listing_id,brand,model,year,km_driven,fuel,transmission,owners,city,price
+AB3174,Honda,City,2016,"104,900 km",Petrol,Automatic,,Mumbai,₹4.06 Lakh
+AB3228,Tata,Nexon,2024,"22,400 km",diesel,Manual,,Bengaluru,877000
+AB3210,Tata,Nexon,2017,100400,Petrol,Manual,1st,Bengaluru,₹3.73 Lakh
+AB3170,Toyota,Innova,2021,"72,400 km",DIESEL,Manual,1st,Mumbai,₹11.14 Lakh
+AB3139,Hyundai,Creta,2023,"31,300 km",Petrol,Automatic,2nd,Chennai,1117000
+AB3150,Mahindra,XUV500,2018,"78,500 km",Diesel,Manual,2nd,Chennai,628000
+AB3221,Tata,Nexon,2020,"65,500 km",PETROL,Manual,1st,Delhi,₹5.20 Lakh
+AB3238,Toyota,Innova,2016,112400,Diesel,Manual,,Bengaluru,₹7.01 Lakh
+AB3215,Hyundai,Creta,2019,91500,Petrol ,Manual,1st,Mumbai,₹5.91 Lakh
+AB3198,Maruti,Swift,2016,104400,CNG,Manual,1st,Pune,199000
+AB3116,Hyundai,Creta,2016,"109,100 km",Petrol ,Manual,1st,Delhi,₹4.58 Lakh
+AB3189,Hyundai,Creta,2018,"86,100 km",Diesel,Automatic,1st,Chennai,₹6.25 Lakh
+AB3234,Toyota,Innova,2022,"40,500 km",Diesel ,Manual,3rd,Chennai,1274000
+AB3207,Hyundai,Creta,2015,"117,700 km",Petrol,Manual,1st,Delhi,₹4.07 Lakh
+AB3121,Hyundai,Creta,2018,"77,300 km",Petrol ,Manual,1st,Pune,₹5.33 Lakh
+AB3208,Honda,City,2022,"45,700 km",Petrol,Manual,1st,Bengaluru,₹7.10 Lakh
+AB3126,Maruti,Swift,2014,132800,petrol,Manual,1st,Pune,₹1.60 Lakh
+AB3117,Tata,Nexon,2017,118500,Petrol,Automatic,1st,Bengaluru,₹41.10 Lakh
+AB3109,Hyundai,i20,2023,45700,Petrol ,Automatic,1st,Mumbai,₹6.23 Lakh
+AB3229,Hyundai,Creta,2018,89300,Petrol,Automatic,1st,Pune,₹6.58 Lakh
+AB3192,Hyundai,i20,2018,"74,300 km",Petrol,Automatic,3rd,Delhi,364000
+AB3177,Hyundai,i20,2019,77200,Petrol,Manual,2nd,Pune,₹3.63 Lakh
+AB3151,Mahindra,XUV500,2017,"79,900 km",Diesel,Manual,1st,Mumbai,₹5.84 Lakh
+AB3140,Mahindra,XUV500,2019,69000,Diesel ,Automatic,2nd,Pune,₹8.96 Lakh
+AB3123,Toyota,Innova,2022,"47,300 km",Diesel ,Automatic,1st,Delhi,₹16.18 Lakh
+AB3235,Hyundai,Creta,2018,95100,Petrol,Manual,1st,Mumbai,₹5.28 Lakh
+AB3217,Honda,City,2021,"54,100 km",Diesel ,Manual,1st,Chennai,₹7.34 Lakh
+AB3132,Hyundai,i20,2013,"146,900 km",PETROL,Manual,1st,Bengaluru,₹1.79 Lakh
+AB3165,Hyundai,Creta,2016,"105,400 km",Petrol,Manual,2nd,Chennai,₹4.33 Lakh
+AB3225,Hyundai,Creta,2015,"127,500 km",Petrol ,Automatic,1st,Mumbai,448000
+AB3159,Hyundai,i20,2022,"49,000 km",cng,Manual,2nd,Chennai,₹4.46 Lakh
+AB3178,Honda,City,2023,37000,Petrol,Manual,1st,Delhi,₹7.52 Lakh
+AB3223,Maruti,Baleno,2017,94400,DIESEL,Manual,1st,Delhi,₹2.54 Lakh
+AB3162,Honda,City,2024,"3,200 km",Petrol ,Manual,1st,Bengaluru,₹8.44 Lakh
+AB3152,Hyundai,Creta,2020,"81,700 km",Diesel,Manual,1st,Pune,₹7.02 Lakh
+AB3115,Mahindra,XUV500,2015,119600,diesel,Manual,,Chennai,₹4.84 Lakh
+AB3149,Hyundai,i20,2022,"39,400 km",petrol,Manual,2nd,Mumbai,₹4.55 Lakh
+AB3104,Toyota,Innova,2016,"112,600 km",diesel,Manual,2nd,Chennai,₹7.11 Lakh
+AB3233,Honda,City,2014,121500,diesel,Manual,1st,Chennai,₹2.86 Lakh
+AB3133,Hyundai,i20,2018,"95,000 km",diesel,Automatic,2nd,Chennai,355000
+AB3186,Mahindra,XUV500,2013,134700,diesel,Automatic,1st,Bengaluru,438000
+AB3144,Honda,City,2021,53200,Diesel,Manual,,Pune,659000
+AB3114,Hyundai,Creta,2023,28600,CNG,Manual,1st,Pune,₹9.55 Lakh
+AB3230,Hyundai,Creta,2016,"102,200 km",CNG ,Manual,1st,Mumbai,₹4.28 Lakh
+AB3216,Honda,City,2023,"37,600 km",Petrol ,Manual,2nd,Delhi,₹7.58 Lakh
+AB3171,Honda,City,2020,58500,petrol,Manual,1st,Delhi,₹5.95 Lakh
+AB3128,Maruti,Swift,2021,"45,700 km",CNG ,Manual,2nd,Mumbai,326000
+AB3131,Hyundai,Creta,2022,40100,Petrol,Manual,1st,Delhi,851000
+AB3156,Maruti,Baleno,2016,"115,600 km",diesel,Manual,1st,Chennai,₹2.58 Lakh
+AB3197,Toyota,Innova,2020,78200,DIESEL,Manual,1st,Chennai,₹10.67 Lakh
+AB3105,Hyundai,Creta,2019,"83,900 km",PETROL,Manual,3rd,Bengaluru,₹6.00 Lakh
+AB3125,Toyota,Innova,2021,"45,300 km",Diesel ,Manual,1st,Mumbai,₹11.40 Lakh
+AB3142,Maruti,Baleno,2022,"43,600 km",DIESEL,Manual,1st,Mumbai,₹4.61 Lakh
+AB3211,Honda,City,2018,"93,600 km",cng,Manual,,Pune,433000
+AB3141,Maruti,Swift,2021,"59,100 km",Diesel ,Manual,3rd,Delhi,413999
+AB3245,Honda,City,2018,"84,800 km",Diesel ,Manual,1st,Mumbai,505999
+AB3201,Toyota,Innova,2019,"69,600 km",Diesel,Manual,1st,Mumbai,₹9.04 Lakh
+AB3137,Mahindra,XUV500,2019,"73,800 km",Diesel ,Manual,3rd,Bengaluru,808000
+AB3179,Hyundai,Creta,2013,"151,100 km",PETROL,Manual,1st,Mumbai,₹3.00 Lakh
+AB3153,Hyundai,Creta,2016,"104,900 km",Petrol,Manual,1st,Pune,₹4.07 Lakh
+AB3241,Hyundai,i20,2024,"16,200 km",petrol,Manual,2nd,Delhi,₹6.41 Lakh
+AB3118,Toyota,Innova,2018,"99,100 km",diesel,Automatic,1st,Pune,₹9.22 Lakh
+AB3130,Maruti,Baleno,2014,115200,diesel,Manual,3rd,Chennai,₹1.79 Lakh
+AB3157,Maruti,Baleno,2019,81100,Diesel ,Manual,3rd,Chennai,₹3.59 Lakh
+AB3183,Maruti,Swift,2018,"90,500 km",Petrol ,Manual,1st,Delhi,₹2.46 Lakh
+AB3158,Hyundai,i20,2018,"85,300 km",petrol,Manual,2nd,Chennai,₹3.18 Lakh
+AB3119,Tata,Nexon,2015,124500,diesel,Automatic,1st,Mumbai,₹3.48 Lakh
+AB3193,Toyota,Innova,2014,"141,900 km",diesel,Manual,1st,Bengaluru,₹5.46 Lakh
+AB3194,Maruti,Baleno,2023,"20,700 km",Petrol,Manual,3rd,Pune,₹5.00 Lakh
+AB3110,Maruti,Baleno,2016,"116,200 km",Petrol,Manual,3rd,Pune,221000
+AB3244,Hyundai,Creta,2014,"132,000 km",petrol,Manual,1st,Bengaluru,₹3.48 Lakh
+AB3240,Tata,Nexon,2014,"124,500 km",Diesel ,Manual,2nd,Mumbai,₹2.55 Lakh
+AB3181,Hyundai,i20,2013,"139,300 km",DIESEL,Automatic,1st,Pune,₹2.00 Lakh
+AB3112,Tata,Nexon,2021,44300,diesel,Manual,1st,Mumbai,₹6.41 Lakh
+AB3242,Tata,Nexon,2020,"71,800 km",CNG,Manual,1st,Chennai,₹4.94 Lakh
+AB3180,Honda,City,2021,48900,diesel,Automatic,1st,Bengaluru,₹7.42 Lakh
+AB3212,Maruti,Swift,2017,"104,200 km",Diesel,Manual,1st,Bengaluru,₹2.37 Lakh
+AB3195,Maruti,Swift,2014,"130,400 km",PETROL,Automatic,2nd,Pune,₹1.71 Lakh
+AB3111,Hyundai,i20,2014,"129,000 km",Petrol,Manual,1st,Delhi,202000
+AB3148,Maruti,Baleno,2024,6500,DIESEL,Manual,1st,Chennai,655000
+AB3173,Maruti,Baleno,2022,42100,Diesel,Manual,1st,Bengaluru,₹5.07 Lakh
+AB3205,Honda,City,2021,"55,300 km",petrol,Manual,1st,Chennai,₹6.23 Lakh
+AB3198,Maruti,Swift,2016,104400,CNG,Manual,1st,Pune,199000
+AB3185,Hyundai,i20,2023,35500,Petrol,Automatic,2nd,Delhi,₹6.36 Lakh
+AB3113,Hyundai,Creta,2014,124700,DIESEL,Manual,2nd,Bengaluru,₹3.90 Lakh
+AB3120,Honda,City,2016,119300,diesel,Manual,2nd,Delhi,₹4.09 Lakh
+AB3226,Mahindra,XUV500,2014,130700,Diesel ,Manual,2nd,Bengaluru,434000
+AB3186,Mahindra,XUV500,2013,134700,diesel,Automatic,1st,Bengaluru,438000
+AB3243,Maruti,Swift,2018,98300,Petrol,Manual,1st,Bengaluru,₹2.53 Lakh
+AB3200,Maruti,Swift,2017,"96,100 km",CNG,Manual,1st,Chennai,₹2.11 Lakh
+AB3106,Maruti,Baleno,2016,"132,900 km",diesel,Automatic,3rd,Mumbai,₹2.61 Lakh
+AB3112,Tata,Nexon,2021,44300,diesel,Manual,1st,Mumbai,₹6.41 Lakh
+AB3135,Hyundai,Creta,2023,13400,PETROL,Manual,1st,Pune,₹9.13 Lakh
+AB3107,Honda,City,2022,"37,600 km",DIESEL,Manual,1st,Chennai,₹7.55 Lakh
+AB3190,Hyundai,Creta,2021,"64,500 km",DIESEL,Manual,1st,Bengaluru,₹8.45 Lakh
+AB3175,Mahindra,XUV500,2014,"115,100 km",Diesel,Manual,3rd,Bengaluru,₹4.47 Lakh
+AB3147,Honda,City,2013,"135,200 km",CNG ,Manual,1st,Pune,₹2.48 Lakh
+AB3155,Tata,Nexon,2019,70100,Diesel ,Manual,1st,Delhi,₹4.86 Lakh
+AB3103,Maruti,Baleno,2013,144500,Petrol,Automatic,3rd,Mumbai,169000
+AB3134,Toyota,Innova,2016,117600,Diesel,Manual,1st,Bengaluru,₹6.63 Lakh
+AB3172,Hyundai,Creta,2019,85300,Diesel,Manual,,Chennai,₹6.49 Lakh
+AB3146,Toyota,Innova,2014,"131,300 km",diesel,Manual,2nd,Mumbai,₹5.35 Lakh
+AB3222,Toyota,Innova,2013,148600,Diesel,Manual,2nd,Delhi,₹4.65 Lakh
+AB3187,Tata,Nexon,2016,"113,500 km",CNG,Automatic,1st,Pune,343000
+AB3213,Maruti,Swift,2015,120200,CNG,Manual,1st,Bengaluru,₹1.78 Lakh
+AB3168,Mahindra,XUV500,2024,25300,Diesel,Manual,1st,Mumbai,1261000
+AB3129,Tata,Nexon,2013,147400,Diesel,Automatic,1st,Chennai,₹2.72 Lakh
+AB3138,Hyundai,i20,2019,"73,300 km",Diesel,Automatic,1st,Pune,423000
+AB3231,Toyota,Innova,2022,44800,diesel,Manual,,Chennai,₹12.73 Lakh
+AB3196,Toyota,Innova,2022,"31,700 km",Diesel,Manual,1st,Bengaluru,₹13.24 Lakh
+AB3166,Toyota,Innova,2019,"81,500 km",Diesel ,Manual,1st,Mumbai,₹9.41 Lakh
+AB3143,Mahindra,XUV500,2024,9600,Diesel,Manual,,Pune,₹12.81 Lakh
+AB3176,Maruti,Baleno,2014,141500,cng,Automatic,1st,Mumbai,₹1.99 Lakh
+AB3236,Toyota,Innova,2018,89600,Diesel,Automatic,2nd,Bengaluru,₹9.95 Lakh
+AB3145,Hyundai,i20,2023,26100,petrol,Manual,,Mumbai,559000
+AB3214,Mahindra,XUV500,2014,133900,DIESEL,Manual,1st,Bengaluru,₹4.16 Lakh
+AB3161,Maruti,Baleno,2022,"34,000 km",CNG,Manual,2nd,Bengaluru,₹4.25 Lakh
+AB3102,Mahindra,XUV500,2024,28600,diesel,Manual,,Mumbai,₹13.06 Lakh
+AB3169,Hyundai,Creta,2018,"81,500 km",Petrol,Manual,2nd,Pune,₹5.12 Lakh
+AB3227,Maruti,Swift,2021,41500,diesel,Manual,3rd,Mumbai,421000
+AB3184,Hyundai,i20,2015,"117,400 km",Petrol,Manual,1st,Chennai,₹2.08 Lakh
+AB3232,Maruti,Swift,2023,"50,800 km",cng,Manual,1st,Pune,₹4.61 Lakh
+AB3122,Honda,City,2021,"60,400 km",Petrol,Automatic,2nd,Mumbai,₹7.50 Lakh
+AB3239,Maruti,Baleno,2023,28700,Petrol,Automatic,1st,Delhi,₹5.36 Lakh
+AB3124,Tata,Nexon,2019,"89,500 km",Petrol,Automatic,1st,Bengaluru,₹5.07 Lakh
+AB3154,Toyota,Innova,2015,"122,300 km",Diesel,Manual,1st,Chennai,₹6.26 Lakh
+AB3160,Honda,City,2021,"49,200 km",Diesel,Automatic,2nd,Bengaluru,₹8.23 Lakh
+AB3203,Hyundai,Creta,2017,"108,700 km",Petrol ,Manual,1st,Mumbai,₹4.59 Lakh
+AB3219,Hyundai,i20,2018,"86,800 km",PETROL,Manual,1st,Delhi,₹3.13 Lakh
+AB3101,Hyundai,Creta,2016,118500,petrol,Manual,1st,Pune,₹4.57 Lakh
+AB3188,Maruti,Baleno,2013,"133,500 km",Petrol ,Manual,,Pune,₹14.60 Lakh
+AB3224,Maruti,Swift,2020,"75,000 km",petrol,Manual,1st,Bengaluru,₹3.23 Lakh
+AB3218,Mahindra,XUV500,2022,"43,200 km",diesel,Manual,1st,Pune,₹10.41 Lakh
+AB3237,Maruti,Baleno,2022,"54,400 km",CNG ,Manual,1st,Bengaluru,₹4.24 Lakh
+AB3127,Honda,City,2015,130500,Petrol ,Manual,3rd,Pune,₹3.36 Lakh
+AB3163,Hyundai,i20,2023,26700,PETROL,Automatic,,Pune,660000
+AB3220,Mahindra,XUV500,2020,"72,400 km",diesel,Automatic,2nd,Pune,₹9.79 Lakh
+AB3206,Maruti,Swift,2013,"132,100 km",PETROL,Manual,1st,Chennai,₹1.48 Lakh
+AB3167,Maruti,Baleno,2023,"46,400 km",DIESEL,Manual,3rd,Mumbai,₹5.73 Lakh
+AB3136,Honda,City,2017,"88,600 km",diesel,Manual,1st,Pune,404000
+AB3164,Hyundai,Creta,2019,"71,100 km",Diesel,Manual,2nd,Bengaluru,₹6.54 Lakh
+AB3209,Hyundai,i20,2022,60900,diesel,Automatic,2nd,Pune,₹6.05 Lakh
+AB3182,Honda,City,2023,"32,900 km",Diesel ,Automatic,1st,Chennai,974000
+AB3202,Mahindra,XUV500,2019,"69,300 km",Diesel,Manual,1st,Pune,₹7.17 Lakh
+AB3108,Mahindra,XUV500,2015,"127,800 km",Diesel,Manual,1st,Mumbai,₹4.72 Lakh
+AB3191,Maruti,Swift,2020,"58,000 km",cng,Manual,1st,Chennai,₹3.00 Lakh
+AB3199,Tata,Nexon,2013,152600,Petrol ,Manual,1st,Chennai,₹2.22 Lakh
+AB3204,Hyundai,Creta,2018,91800,Diesel,Automatic,1st,Bengaluru,₹6.86 Lakh
+AB3152,Hyundai,Creta,2020,"81,700 km",Diesel,Manual,1st,Pune,₹7.02 Lakh
+AB3100,Toyota,Innova,2023,36000,Diesel,Manual,3rd,Bengaluru,₹14.10 Lakh
