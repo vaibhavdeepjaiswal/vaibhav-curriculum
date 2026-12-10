@@ -1,0 +1,121 @@
+sku,product,category,mrp,cost,units_week
+FC3001,Toor dal 1kg (B),Staples,190,171,95
+FC3002,Basmati rice 5kg (A),Staples,740,674,123
+FC3003,Atta 10kg (A),Staples,480,388,108
+FC3004,Sugar 1kg (C),Staples,55,48,35
+FC3005,Mustard oil 1L (B),Staples,170,142,49
+FC3006,Poha 500g (C),Staples,40,34,138
+FC3007,Paneer 200g (C),Dairy,95,81,48
+FC3008,Curd 400g (D),Dairy,55,48,61
+FC3009,Ghee 500ml (D),Dairy,295,253,36
+FC3010,Butter 100g (B),Dairy,65,57,115
+FC3011,Cheese slices 200g (B),Dairy,160,148,32
+FC3012,Namkeen 400g (D),Snacks,115,88,17
+FC3013,Cookies 300g (D),Snacks,55,40,55
+FC3014,Chips 90g (A),Snacks,30,19,102
+FC3015,Bhujia 200g (D),Snacks,55,41,21
+FC3016,Rusk 300g (C),Snacks,55,41,83
+FC3017,Shampoo 340ml (D),Personal care,285,210,75
+FC3018,Soap 4-pack (A),Personal care,175,118,35
+FC3019,Toothpaste 150g (C),Personal care,125,81,73
+FC3020,Face wash 100ml (C),Personal care,195,109,27
+FC3021,Hair oil 200ml (A),Personal care,150,99,115
+FC3022,Tea 500g (D),Beverages,285,223,11
+FC3023,Coffee 200g (C),Beverages,375,301,101
+FC3024,Juice 1L (D),Beverages,125,91,63
+FC3025,Health drink 500g (A),Beverages,240,187,59
+FC3026,Toor dal 1kg (A),Staples,155,138,24
+FC3027,Basmati rice 5kg (C),Staples,740,674,52
+FC3028,Atta 10kg (B),Staples,495,442,21
+FC3029,Sugar 1kg (B),Staples,50,45,16
+FC3030,Mustard oil 1L (C),Staples,200,166,8
+FC3031,Poha 500g (C),Staples,50,46,53
+FC3032,Paneer 200g (B),Dairy,85,77,132
+FC3033,Curd 400g (D),Dairy,60,55,71
+FC3034,Ghee 500ml (C),Dairy,375,337,124
+FC3035,Butter 100g (A),Dairy,65,55,63
+FC3036,Cheese slices 200g (D),Dairy,140,127,64
+FC3037,Namkeen 400g (D),Snacks,120,83,99
+FC3038,Cookies 300g (C),Snacks,60,39,112
+FC3039,Chips 90g (C),Snacks,30,18,52
+FC3040,Bhujia 200g (C),Snacks,75,47,106
+FC3041,Rusk 300g (C),Snacks,45,33,10
+FC3042,Shampoo 340ml (B),Personal care,330,225,63
+FC3043,Soap 4-pack (C),Personal care,175,113,94
+FC3044,Toothpaste 150g (D),Personal care,110,78,132
+FC3045,Face wash 100ml (A),Personal care,185,124,84
+FC3046,Hair oil 200ml (C),Personal care,120,68,47
+FC3047,Tea 500g (D),Beverages,255,177,32
+FC3048,Coffee 200g (B),Beverages,440,348,127
+FC3049,Juice 1L (B),Beverages,110,88,140
+FC3050,Health drink 500g (B),Beverages,270,207,131
+FC3051,Toor dal 1kg (B),Staples,195,164,20
+FC3052,Basmati rice 5kg (D),Staples,705,609,62
+FC3053,Atta 10kg (A),Staples,415,349,139
+FC3054,Sugar 1kg (C),Staples,50,41,49
+FC3055,Mustard oil 1L (C),Staples,160,147,97
+FC3056,Poha 500g (B),Staples,50,43,41
+FC3057,Paneer 200g (B),Dairy,85,74,120
+FC3058,Curd 400g (B),Dairy,60,55,119
+FC3059,Ghee 500ml (D),Dairy,290,265,135
+FC3060,Butter 100g (D),Dairy,50,41,48
+FC3061,Cheese slices 200g (B),Dairy,150,130,134
+FC3062,Namkeen 400g (B),Snacks,120,82,12
+FC3063,Cookies 300g (C),Snacks,60,47,5
+FC3064,Chips 90g (B),Snacks,30,20,122
+FC3065,Bhujia 200g (A),Snacks,75,51,94
+FC3066,Rusk 300g (D),Snacks,55,38,67
+FC3067,Shampoo 340ml (A),Personal care,320,204,71
+FC3068,Soap 4-pack (C),Personal care,160,112,99
+FC3069,Toothpaste 150g (A),Personal care,105,73,98
+FC3070,Face wash 100ml (B),Personal care,195,114,107
+FC3071,Hair oil 200ml (B),Personal care,120,82,31
+FC3072,Tea 500g (D),Beverages,255,181,104
+FC3073,Coffee 200g (A),Beverages,450,337,27
+FC3074,Juice 1L (A),Beverages,105,79,98
+FC3075,Health drink 500g (B),Beverages,285,196,37
+FC3076,Toor dal 1kg (D),Staples,165,136,34
+FC3077,Basmati rice 5kg (B),Staples,650,522,17
+FC3078,Atta 10kg (C),Staples,445,374,8
+FC3079,Sugar 1kg (A),Staples,55,46,41
+FC3080,Mustard oil 1L (A),Staples,195,179,60
+FC3081,Poha 500g (B),Staples,45,37,85
+FC3082,Paneer 200g (D),Dairy,85,76,102
+FC3083,Curd 400g (D),Dairy,55,50,13
+FC3084,Ghee 500ml (D),Dairy,320,291,114
+FC3085,Butter 100g (D),Dairy,55,46,86
+FC3086,Cheese slices 200g (A),Dairy,130,112,136
+FC3087,Namkeen 400g (A),Snacks,115,86,79
+FC3088,Cookies 300g (A),Snacks,60,47,62
+FC3089,Chips 90g (A),Snacks,25,19,15
+FC3090,Bhujia 200g (C),Snacks,60,43,92
+FC3091,Rusk 300g (C),Snacks,45,36,85
+FC3092,Shampoo 340ml (C),Personal care,310,188,89
+FC3093,Soap 4-pack (D),Personal care,190,141,63
+FC3094,Toothpaste 150g (D),Personal care,105,63,9
+FC3095,Face wash 100ml (D),Personal care,205,126,65
+FC3096,Hair oil 200ml (D),Personal care,140,101,53
+FC3097,Tea 500g (A),Beverages,295,223,131
+FC3098,Coffee 200g (C),Beverages,405,323,62
+FC3099,Juice 1L (B),Beverages,130,103,105
+FC3100,Health drink 500g (A),Beverages,245,200,129
+FC3101,Toor dal 1kg (C),Staples,170,138,121
+FC3102,Basmati rice 5kg (B),Staples,640,514,123
+FC3103,Atta 10kg (C),Staples,515,446,41
+FC3104,Sugar 1kg (B),Staples,45,38,96
+FC3105,Mustard oil 1L (D),Staples,200,161,90
+FC3106,Poha 500g (C),Staples,45,40,67
+FC3107,Paneer 200g (D),Dairy,80,73,5
+FC3108,Curd 400g (A),Dairy,55,48,115
+FC3109,Ghee 500ml (D),Dairy,335,280,69
+FC3110,Butter 100g (B),Dairy,55,50,13
+FC3111,Cheese slices 200g (A),Dairy,135,113,69
+FC3112,Namkeen 400g (B),Snacks,120,85,106
+FC3113,Cookies 300g (D),Snacks,60,38,91
+FC3114,Chips 90g (C),Snacks,35,22,42
+FC3115,Bhujia 200g (C),Snacks,60,37,64
+FC3116,Rusk 300g (B),Snacks,50,39,131
+FC3117,Shampoo 340ml (D),Personal care,360,217,14
+FC3118,Soap 4-pack (D),Personal care,160,113,10
+FC3119,Toothpaste 150g (A),Personal care,120,68,112
+FC3120,Face wash 100ml (D),Personal care,200,132,71
