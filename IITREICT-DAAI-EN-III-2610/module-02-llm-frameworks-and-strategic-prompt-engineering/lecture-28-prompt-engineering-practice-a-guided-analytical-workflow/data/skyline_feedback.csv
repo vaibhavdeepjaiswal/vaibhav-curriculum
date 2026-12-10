@@ -1,0 +1,121 @@
+feedback_id,route,rating,comment,checked_topic
+FB7001,BOM-BLR,1,Checked bag was delivered to the wrong belt.,baggage
+FB7002,DEL-BLR,4,Staff at the gate were very helpful and polite.,crew
+FB7003,DEL-BLR,2,Boarding started 35 minutes after the time on the pass.,delay
+FB7004,DEL-BLR,2,Cabin crew were rude when I asked for water.,crew
+FB7005,BOM-BLR,2,Cabin crew were rude when I asked for water.,crew
+FB7006,DEL-BLR,2,Flight left 90 minutes late and nobody explained why.,delay
+FB7007,DEL-BOM,5,"Hot upma was tasty, good value.",food
+FB7008,DEL-BLR,4,Bags were on the belt quickly.,baggage
+FB7009,BOM-BLR,2,The crew ignored the call button twice.,crew
+FB7010,DEL-BLR,2,Seat tray was broken.,seat
+FB7011,DEL-BOM,1,Boarding started 75 minutes after the time on the pass.,delay
+FB7012,DEL-BOM,2,Cabin crew were rude when I asked for water.,crew
+FB7013,DEL-BOM,4,Staff at the gate were very helpful and polite.,crew
+FB7014,DEL-BOM,2,Boarding started 50 minutes after the time on the pass.,delay
+FB7015,DEL-BOM,2,Flight left 90 minutes late and nobody explained why.,delay
+FB7016,BOM-BLR,5,Snack box was fresh.,food
+FB7017,DEL-BOM,2,Cabin crew were rude when I asked for water.,crew
+FB7018,DEL-BOM,1,The sandwich was stale and cold.,food
+FB7019,DEL-BLR,1,Paid for a meal that was not loaded.,food
+FB7020,DEL-BOM,2,Checked bag was delivered to the wrong belt.,baggage
+FB7021,DEL-BOM,2,Paid for a meal that was not loaded.,food
+FB7022,BOM-BLR,5,Bags were on the belt quickly.,baggage
+FB7023,BOM-BLR,2,We sat on the runway for 50 minutes.,delay
+FB7024,DEL-BLR,2,My paid window seat was changed to a middle seat.,seat
+FB7025,DEL-BOM,2,Bag arrived with a broken handle.,baggage
+FB7026,BOM-BLR,2,The sandwich was stale and cold.,food
+FB7027,DEL-BOM,1,We sat on the runway for 90 minutes.,delay
+FB7028,DEL-BLR,5,Crew were friendly and quick.,crew
+FB7029,BOM-BLR,2,Bag arrived with a broken handle.,baggage
+FB7030,DEL-BLR,1,Cabin crew were rude when I asked for water.,crew
+FB7031,DEL-BOM,2,We sat on the runway for 90 minutes.,delay
+FB7032,DEL-BOM,2,"Landed 35 minutes late, missed my meeting.",delay
+FB7033,DEL-BLR,2,Checked bag was delivered to the wrong belt.,baggage
+FB7034,DEL-BLR,2,Checked bag was delivered to the wrong belt.,baggage
+FB7035,DEL-BLR,2,Paid for a meal that was not loaded.,food
+FB7036,BOM-BLR,2,"My bag came out last, after a 40 minute wait.",baggage
+FB7037,DEL-BOM,1,We sat on the runway for 90 minutes.,delay
+FB7038,DEL-BOM,2,"Landed 50 minutes late, missed my meeting.",delay
+FB7039,DEL-BLR,2,Bag arrived with a broken handle.,baggage
+FB7040,DEL-BOM,2,"My bag came out last, after a 40 minute wait.",baggage
+FB7041,DEL-BLR,5,Bags were on the belt quickly.,baggage
+FB7042,BOM-BLR,5,Snack box was fresh.,food
+FB7043,BOM-BLR,1,Bag arrived with a broken handle.,baggage
+FB7044,BOM-BLR,2,"Landed 90 minutes late, missed my meeting.",delay
+FB7045,BOM-BLR,5,"Hot upma was tasty, good value.",food
+FB7046,DEL-BLR,1,Flight left 75 minutes late and nobody explained why.,delay
+FB7047,DEL-BOM,2,Seat would not recline and legroom was tight.,seat
+FB7048,DEL-BOM,2,We sat on the runway for 50 minutes.,delay
+FB7049,DEL-BLR,2,We sat on the runway for 90 minutes.,delay
+FB7050,BOM-BLR,1,Flight left 75 minutes late and nobody explained why.,delay
+FB7051,DEL-BOM,1,"Landed 90 minutes late, missed my meeting.",delay
+FB7052,BOM-BLR,1,The sandwich was stale and cold.,food
+FB7053,DEL-BLR,2,Paid for a meal that was not loaded.,food
+FB7054,DEL-BLR,5,Bags were on the belt quickly.,baggage
+FB7055,BOM-BLR,1,Flight left 50 minutes late and nobody explained why.,delay
+FB7056,DEL-BLR,2,My paid window seat was changed to a middle seat.,seat
+FB7057,DEL-BOM,2,"Landed 50 minutes late, missed my meeting.",delay
+FB7058,BOM-BLR,4,Bags were on the belt quickly.,baggage
+FB7059,BOM-BLR,2,Flight left 35 minutes late and nobody explained why.,delay
+FB7060,BOM-BLR,2,We sat on the runway for 50 minutes.,delay
+FB7061,DEL-BLR,4,Comfortable seat with good legroom.,seat
+FB7062,DEL-BOM,2,Seat would not recline and legroom was tight.,seat
+FB7063,DEL-BLR,2,Flight left 90 minutes late and nobody explained why.,delay
+FB7064,BOM-BLR,1,Paid for a meal that was not loaded.,food
+FB7065,DEL-BOM,1,"Landed 35 minutes late, missed my meeting.",delay
+FB7066,DEL-BLR,1,Seat tray was broken.,seat
+FB7067,DEL-BOM,2,"Landed 75 minutes late, missed my meeting.",delay
+FB7068,BOM-BLR,2,The sandwich was stale and cold.,food
+FB7069,DEL-BOM,1,We sat on the runway for 75 minutes.,delay
+FB7070,BOM-BLR,4,Comfortable seat with good legroom.,seat
+FB7071,DEL-BOM,4,Comfortable seat with good legroom.,seat
+FB7072,DEL-BLR,2,Checked bag was delivered to the wrong belt.,baggage
+FB7073,DEL-BLR,1,Paid for a meal that was not loaded.,food
+FB7074,DEL-BOM,1,"My bag came out last, after a 40 minute wait.",baggage
+FB7075,BOM-BLR,5,Bags were on the belt quickly.,baggage
+FB7076,DEL-BOM,4,"Hot upma was tasty, good value.",food
+FB7077,DEL-BLR,5,Comfortable seat with good legroom.,seat
+FB7078,BOM-BLR,2,Boarding started 50 minutes after the time on the pass.,delay
+FB7079,BOM-BLR,2,My paid window seat was changed to a middle seat.,seat
+FB7080,DEL-BLR,2,We sat on the runway for 50 minutes.,delay
+FB7081,DEL-BOM,1,"Landed 90 minutes late, missed my meeting.",delay
+FB7082,DEL-BLR,5,"Hot upma was tasty, good value.",food
+FB7083,BOM-BLR,2,Flight left 50 minutes late and nobody explained why.,delay
+FB7084,DEL-BOM,2,"Landed 35 minutes late, missed my meeting.",delay
+FB7085,DEL-BLR,2,The crew ignored the call button twice.,crew
+FB7086,BOM-BLR,1,Cabin crew were rude when I asked for water.,crew
+FB7087,DEL-BLR,2,My paid window seat was changed to a middle seat.,seat
+FB7088,DEL-BLR,2,The sandwich was stale and cold.,food
+FB7089,DEL-BOM,2,Flight left 50 minutes late and nobody explained why.,delay
+FB7090,DEL-BOM,1,The sandwich was stale and cold.,food
+FB7091,BOM-BLR,2,My paid window seat was changed to a middle seat.,seat
+FB7092,DEL-BOM,4,Snack box was fresh.,food
+FB7093,BOM-BLR,2,The sandwich was stale and cold.,food
+FB7094,DEL-BLR,4,Staff at the gate were very helpful and polite.,crew
+FB7095,DEL-BLR,2,Bag arrived with a broken handle.,baggage
+FB7096,DEL-BLR,2,Boarding started 90 minutes after the time on the pass.,delay
+FB7097,DEL-BOM,2,We sat on the runway for 90 minutes.,delay
+FB7098,DEL-BOM,1,Bag arrived with a broken handle.,baggage
+FB7099,DEL-BLR,2,"Landed 75 minutes late, missed my meeting.",delay
+FB7100,BOM-BLR,2,My paid window seat was changed to a middle seat.,seat
+FB7101,DEL-BLR,1,My paid window seat was changed to a middle seat.,seat
+FB7102,DEL-BOM,1,The crew ignored the call button twice.,crew
+FB7103,DEL-BOM,2,Flight left 50 minutes late and nobody explained why.,delay
+FB7104,DEL-BOM,2,We sat on the runway for 75 minutes.,delay
+FB7105,BOM-BLR,2,Paid for a meal that was not loaded.,food
+FB7106,DEL-BOM,1,Boarding started 75 minutes after the time on the pass.,delay
+FB7107,BOM-BLR,5,Crew were friendly and quick.,crew
+FB7108,DEL-BOM,2,"Landed 50 minutes late, missed my meeting.",delay
+FB7109,BOM-BLR,5,Crew were friendly and quick.,crew
+FB7110,BOM-BLR,5,Bags were on the belt quickly.,baggage
+FB7111,BOM-BLR,2,The sandwich was stale and cold.,food
+FB7112,DEL-BOM,2,Seat would not recline and legroom was tight.,seat
+FB7113,DEL-BLR,5,"Hot upma was tasty, good value.",food
+FB7114,DEL-BOM,4,Comfortable seat with good legroom.,seat
+FB7115,DEL-BOM,5,"Hot upma was tasty, good value.",food
+FB7116,DEL-BLR,2,Boarding started 50 minutes after the time on the pass.,delay
+FB7117,BOM-BLR,5,Crew were friendly and quick.,crew
+FB7118,BOM-BLR,4,Snack box was fresh.,food
+FB7119,DEL-BOM,2,We sat on the runway for 90 minutes.,delay
+FB7120,DEL-BOM,2,My paid window seat was changed to a middle seat.,seat
