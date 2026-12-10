@@ -1,0 +1,121 @@
+ticket_id,city,complaint,true_service,true_issue,true_refund
+HP5001,Bengaluru,Booked fan installation. An extra Rs 150 was added at the end. Just flagging this for your team.,electrician,price,no
+HP5002,Chennai,Booked fan installation. I waited 4 hours past the booked time. Just flagging this for your team.,electrician,late,no
+HP5003,Pune,Booked geyser installation. The work was poor and had to be redone. I hope you look into it.,plumbing,quality,no
+HP5004,Bengaluru,Booked bathroom cleaning. Nobody arrived until 3 hours after the slot. Please make sure it does not happen again.,cleaning,late,no
+HP5005,Mumbai,Booked geyser installation. Nobody arrived until 2 hours after the slot. Please make sure it does not happen again.,plumbing,late,no
+HP5006,Bengaluru,Booked manicure at home. I was charged Rs 300 more than the quote. I want a full refund.,salon,price,yes
+HP5007,Chennai,Booked haircut at home. It broke again the next day. Please refund my money.,salon,quality,yes
+HP5008,Pune,Booked deep cleaning of my flat. He argued and refused to clean up. Please refund my money.,cleaning,behaviour,yes
+HP5009,Chennai,Booked the leaking pipe job. The final bill was Rs 300 above the app price. Please make sure it does not happen again.,plumbing,price,no
+HP5010,Pune,Booked deep cleaning of my flat. I was charged Rs 450 more than the quote. I want a full refund.,cleaning,price,yes
+HP5011,Hyderabad,Booked inverter wiring. The work was poor and had to be redone. Please make sure it does not happen again.,electrician,quality,no
+HP5012,Hyderabad,Booked fan installation. I was charged Rs 450 more than the quote. Refund the amount to my card.,electrician,price,yes
+HP5013,Pune,Booked geyser installation. The work was poor and had to be redone. Refund the amount to my card.,plumbing,quality,yes
+HP5014,Chennai,Booked the switchboard repair. Half the job was left unfinished. Please make sure it does not happen again.,electrician,quality,no
+HP5015,Chennai,Booked sofa cleaning. It broke again the next day. I hope you look into it.,cleaning,quality,no
+HP5016,Chennai,Booked geyser installation. She spoke very rudely and left early. Please make sure it does not happen again.,plumbing,behaviour,no
+HP5017,Bengaluru,Booked inverter wiring. The professional came 3 hours late. Please make sure it does not happen again.,electrician,late,no
+HP5018,Mumbai,Booked inverter wiring. The professional came 2 hours late. Please make sure it does not happen again.,electrician,late,no
+HP5019,Hyderabad,Booked inverter wiring. I waited 4 hours past the booked time. Please refund my money.,electrician,late,yes
+HP5020,Pune,Booked haircut at home. It broke again the next day. Just flagging this for your team.,salon,quality,no
+HP5021,Chennai,Booked deep cleaning of my flat. He argued and refused to clean up. Just flagging this for your team.,cleaning,behaviour,no
+HP5022,Mumbai,Booked fan installation. I was charged Rs 450 more than the quote. Refund the amount to my card.,electrician,price,yes
+HP5023,Hyderabad,Booked sofa cleaning. The professional came 4 hours late. I want a full refund.,cleaning,late,yes
+HP5024,Hyderabad,Booked kitchen tap repair. It broke again the next day. I want a full refund.,plumbing,quality,yes
+HP5025,Mumbai,Booked deep cleaning of my flat. He argued and refused to clean up. Please make sure it does not happen again.,cleaning,behaviour,no
+HP5026,Hyderabad,Booked geyser installation. The work was poor and had to be redone. I want a full refund.,plumbing,quality,yes
+HP5027,Chennai,Booked deep cleaning of my flat. An extra Rs 200 was added at the end. Refund the amount to my card.,cleaning,price,yes
+HP5028,Mumbai,Booked haircut at home. An extra Rs 200 was added at the end. Just flagging this for your team.,salon,price,no
+HP5029,Pune,Booked the facial appointment. The professional was rude to my mother. I want a full refund.,salon,behaviour,yes
+HP5030,Mumbai,Booked fan installation. The final bill was Rs 300 above the app price. Refund the amount to my card.,electrician,price,yes
+HP5031,Delhi,Booked inverter wiring. The final bill was Rs 300 above the app price. I hope you look into it.,electrician,price,no
+HP5032,Delhi,Booked bathroom cleaning. An extra Rs 150 was added at the end. Please refund my money.,cleaning,price,yes
+HP5033,Pune,Booked sofa cleaning. The final bill was Rs 300 above the app price. Please make sure it does not happen again.,cleaning,price,no
+HP5034,Hyderabad,Booked sofa cleaning. An extra Rs 200 was added at the end. Please make sure it does not happen again.,cleaning,price,no
+HP5035,Hyderabad,Booked kitchen tap repair. An extra Rs 450 was added at the end. Just flagging this for your team.,plumbing,price,no
+HP5036,Pune,Booked haircut at home. Nobody arrived until 2 hours after the slot. Please make sure it does not happen again.,salon,late,no
+HP5037,Hyderabad,Booked kitchen tap repair. It broke again the next day. I hope you look into it.,plumbing,quality,no
+HP5038,Pune,Booked deep cleaning of my flat. I waited 2 hours past the booked time. Just flagging this for your team.,cleaning,late,no
+HP5039,Mumbai,Booked fan installation. An extra Rs 150 was added at the end. Just flagging this for your team.,electrician,price,no
+HP5040,Bengaluru,Booked geyser installation. The final bill was Rs 200 above the app price. Please make sure it does not happen again.,plumbing,price,no
+HP5041,Hyderabad,Booked inverter wiring. I was charged Rs 300 more than the quote. Please make sure it does not happen again.,electrician,price,no
+HP5042,Bengaluru,Booked haircut at home. It broke again the next day. Please make sure it does not happen again.,salon,quality,no
+HP5043,Delhi,Booked deep cleaning of my flat. The professional was rude to my mother. Just flagging this for your team.,cleaning,behaviour,no
+HP5044,Delhi,Booked kitchen tap repair. Nobody arrived until 4 hours after the slot. I hope you look into it.,plumbing,late,no
+HP5045,Bengaluru,Booked the facial appointment. I was charged Rs 200 more than the quote. Please make sure it does not happen again.,salon,price,no
+HP5046,Hyderabad,Booked the switchboard repair. She spoke very rudely and left early. I hope you look into it.,electrician,behaviour,no
+HP5047,Hyderabad,Booked the facial appointment. An extra Rs 450 was added at the end. I hope you look into it.,salon,price,no
+HP5048,Pune,Booked haircut at home. The work was poor and had to be redone. Refund the amount to my card.,salon,quality,yes
+HP5049,Mumbai,Booked geyser installation. It broke again the next day. Please make sure it does not happen again.,plumbing,quality,no
+HP5050,Chennai,Booked haircut at home. She spoke very rudely and left early. Refund the amount to my card.,salon,behaviour,yes
+HP5051,Pune,Booked deep cleaning of my flat. The professional was rude to my mother. Please refund my money.,cleaning,behaviour,yes
+HP5052,Bengaluru,Booked fan installation. An extra Rs 150 was added at the end. Refund the amount to my card.,electrician,price,yes
+HP5053,Bengaluru,Booked inverter wiring. It broke again the next day. Please make sure it does not happen again.,electrician,quality,no
+HP5054,Chennai,Booked haircut at home. I was charged Rs 450 more than the quote. I hope you look into it.,salon,price,no
+HP5055,Mumbai,Booked deep cleaning of my flat. She spoke very rudely and left early. I hope you look into it.,cleaning,behaviour,no
+HP5056,Hyderabad,Booked the leaking pipe job. I was charged Rs 450 more than the quote. Refund the amount to my card.,plumbing,price,yes
+HP5057,Hyderabad,Booked geyser installation. The work was poor and had to be redone. Please refund my money.,plumbing,quality,yes
+HP5058,Mumbai,Booked bathroom cleaning. The final bill was Rs 200 above the app price. Please make sure it does not happen again.,cleaning,price,no
+HP5059,Mumbai,Booked sofa cleaning. The work was poor and had to be redone. Just flagging this for your team.,cleaning,quality,no
+HP5060,Bengaluru,Booked the leaking pipe job. An extra Rs 300 was added at the end. Just flagging this for your team.,plumbing,price,no
+HP5061,Delhi,Booked sofa cleaning. I waited 3 hours past the booked time. Refund the amount to my card.,cleaning,late,yes
+HP5062,Bengaluru,Booked geyser installation. Nobody arrived until 4 hours after the slot. I want a full refund.,plumbing,late,yes
+HP5063,Hyderabad,Booked geyser installation. Nobody arrived until 3 hours after the slot. Just flagging this for your team.,plumbing,late,no
+HP5064,Bengaluru,Booked the facial appointment. The final bill was Rs 450 above the app price. Just flagging this for your team.,salon,price,no
+HP5065,Pune,Booked inverter wiring. The final bill was Rs 200 above the app price. Just flagging this for your team.,electrician,price,no
+HP5066,Chennai,Booked fan installation. Half the job was left unfinished. Just flagging this for your team.,electrician,quality,no
+HP5067,Hyderabad,Booked bathroom cleaning. I was charged Rs 450 more than the quote. Refund the amount to my card.,cleaning,price,yes
+HP5068,Mumbai,Booked sofa cleaning. An extra Rs 450 was added at the end. Please make sure it does not happen again.,cleaning,price,no
+HP5069,Pune,Booked bathroom cleaning. I waited 2 hours past the booked time. Refund the amount to my card.,cleaning,late,yes
+HP5070,Mumbai,Booked the switchboard repair. She spoke very rudely and left early. Refund the amount to my card.,electrician,behaviour,yes
+HP5071,Chennai,Booked inverter wiring. The work was poor and had to be redone. Please refund my money.,electrician,quality,yes
+HP5072,Hyderabad,Booked manicure at home. She spoke very rudely and left early. Just flagging this for your team.,salon,behaviour,no
+HP5073,Bengaluru,Booked haircut at home. The professional was rude to my mother. I want a full refund.,salon,behaviour,yes
+HP5074,Bengaluru,Booked the facial appointment. The work was poor and had to be redone. I hope you look into it.,salon,quality,no
+HP5075,Bengaluru,Booked bathroom cleaning. I waited 2 hours past the booked time. Please make sure it does not happen again.,cleaning,late,no
+HP5076,Delhi,Booked geyser installation. Half the job was left unfinished. Refund the amount to my card.,plumbing,quality,yes
+HP5077,Delhi,Booked manicure at home. The final bill was Rs 150 above the app price. I want a full refund.,salon,price,yes
+HP5078,Delhi,Booked kitchen tap repair. The final bill was Rs 300 above the app price. Refund the amount to my card.,plumbing,price,yes
+HP5079,Pune,Booked fan installation. She spoke very rudely and left early. I hope you look into it.,electrician,behaviour,no
+HP5080,Hyderabad,Booked fan installation. The professional came 3 hours late. Please make sure it does not happen again.,electrician,late,no
+HP5081,Bengaluru,Booked fan installation. An extra Rs 150 was added at the end. Just flagging this for your team.,electrician,price,no
+HP5082,Delhi,Booked geyser installation. He argued and refused to clean up. Refund the amount to my card.,plumbing,behaviour,yes
+HP5083,Mumbai,Booked the switchboard repair. I waited 3 hours past the booked time. Please make sure it does not happen again.,electrician,late,no
+HP5084,Mumbai,Booked the switchboard repair. The work was poor and had to be redone. I hope you look into it.,electrician,quality,no
+HP5085,Chennai,Booked manicure at home. Half the job was left unfinished. I want a full refund.,salon,quality,yes
+HP5086,Mumbai,Booked geyser installation. An extra Rs 300 was added at the end. Please refund my money.,plumbing,price,yes
+HP5087,Bengaluru,Booked inverter wiring. I was charged Rs 150 more than the quote. I want a full refund.,electrician,price,yes
+HP5088,Bengaluru,Booked the facial appointment. An extra Rs 300 was added at the end. Please make sure it does not happen again.,salon,price,no
+HP5089,Delhi,Booked the facial appointment. It broke again the next day. Refund the amount to my card.,salon,quality,yes
+HP5090,Delhi,Booked inverter wiring. Half the job was left unfinished. I hope you look into it.,electrician,quality,no
+HP5091,Chennai,Booked the leaking pipe job. It broke again the next day. I hope you look into it.,plumbing,quality,no
+HP5092,Chennai,Booked the switchboard repair. The professional was rude to my mother. Just flagging this for your team.,electrician,behaviour,no
+HP5093,Mumbai,Booked the leaking pipe job. I was charged Rs 200 more than the quote. I want a full refund.,plumbing,price,yes
+HP5094,Mumbai,Booked the leaking pipe job. I was charged Rs 300 more than the quote. Please make sure it does not happen again.,plumbing,price,no
+HP5095,Bengaluru,Booked haircut at home. I was charged Rs 450 more than the quote. Please make sure it does not happen again.,salon,price,no
+HP5096,Delhi,Booked the leaking pipe job. She spoke very rudely and left early. I hope you look into it.,plumbing,behaviour,no
+HP5097,Delhi,Booked manicure at home. I waited 2 hours past the booked time. Just flagging this for your team.,salon,late,no
+HP5098,Chennai,Booked deep cleaning of my flat. She spoke very rudely and left early. I want a full refund.,cleaning,behaviour,yes
+HP5099,Hyderabad,Booked haircut at home. He argued and refused to clean up. Please make sure it does not happen again.,salon,behaviour,no
+HP5100,Pune,Booked geyser installation. She spoke very rudely and left early. I hope you look into it.,plumbing,behaviour,no
+HP5101,Mumbai,Booked the leaking pipe job. The work was poor and had to be redone. I hope you look into it.,plumbing,quality,no
+HP5102,Hyderabad,Booked bathroom cleaning. I was charged Rs 200 more than the quote. Refund the amount to my card.,cleaning,price,yes
+HP5103,Chennai,Booked bathroom cleaning. The final bill was Rs 450 above the app price. Please make sure it does not happen again.,cleaning,price,no
+HP5104,Pune,Booked inverter wiring. I waited 2 hours past the booked time. I hope you look into it.,electrician,late,no
+HP5105,Bengaluru,Booked the switchboard repair. I waited 2 hours past the booked time. I hope you look into it.,electrician,late,no
+HP5106,Mumbai,Booked deep cleaning of my flat. The professional was rude to my mother. I hope you look into it.,cleaning,behaviour,no
+HP5107,Pune,Booked deep cleaning of my flat. She spoke very rudely and left early. Refund the amount to my card.,cleaning,behaviour,yes
+HP5108,Hyderabad,Booked bathroom cleaning. Half the job was left unfinished. Refund the amount to my card.,cleaning,quality,yes
+HP5109,Delhi,Booked fan installation. The professional was rude to my mother. I hope you look into it.,electrician,behaviour,no
+HP5110,Pune,Booked inverter wiring. An extra Rs 200 was added at the end. Please make sure it does not happen again.,electrician,price,no
+HP5111,Hyderabad,Booked haircut at home. Half the job was left unfinished. Please refund my money.,salon,quality,yes
+HP5112,Hyderabad,Booked deep cleaning of my flat. Nobody arrived until 4 hours after the slot. I hope you look into it.,cleaning,late,no
+HP5113,Bengaluru,Booked haircut at home. The professional was rude to my mother. Just flagging this for your team.,salon,behaviour,no
+HP5114,Hyderabad,Booked manicure at home. Half the job was left unfinished. Just flagging this for your team.,salon,quality,no
+HP5115,Pune,Booked fan installation. I was charged Rs 200 more than the quote. Just flagging this for your team.,electrician,price,no
+HP5116,Mumbai,Booked the switchboard repair. The professional was rude to my mother. Just flagging this for your team.,electrician,behaviour,no
+HP5117,Mumbai,Booked deep cleaning of my flat. I was charged Rs 300 more than the quote. Just flagging this for your team.,cleaning,price,no
+HP5118,Hyderabad,Booked haircut at home. Half the job was left unfinished. I hope you look into it.,salon,quality,no
+HP5119,Hyderabad,Booked deep cleaning of my flat. The professional came 4 hours late. Please make sure it does not happen again.,cleaning,late,no
+HP5120,Mumbai,Booked the facial appointment. Half the job was left unfinished. I want a full refund.,salon,quality,yes

@@ -1,0 +1,495 @@
+{
+ "HP5001": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"price\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5002": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"late\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5003": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"quality\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5004": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"late\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5005": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"late\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5006": {
+  "first": "```json\n{\n  \"service\": \"salon\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5007": {
+  "first": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "error": "ValueError: service='hair salon' is not allowed"
+ },
+ "HP5008": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5009": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5010": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5011": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"quality\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5012": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5013": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5014": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"quality\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5015": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"quality\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5016": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5017": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"late\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5018": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"late\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5019": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5020": {
+  "first": "```json\n{\n  \"service\": \"haircut\",\n  \"issue\": \"quality\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": "```json\n{\n  \"service\": \"haircut\",\n  \"issue\": \"quality\",\n  \"refund\": \"no\"\n}\n```",
+  "error": "ValueError: service='haircut' is not allowed"
+ },
+ "HP5021": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5022": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5023": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"late\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5024": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5025": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5026": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5027": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5028": {
+  "first": "```json\n{\n  \"service\": \"salon\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5029": {
+  "first": "```json\n{\n  \"service\": \"salon\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5030": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5031": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5032": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5033": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5034": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5035": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5036": {
+  "first": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"late\",\n  \"refund\": \"no\"\n}\n```",
+  "error": "ValueError: service='hair salon' is not allowed"
+ },
+ "HP5037": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"quality\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5038": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"late\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5039": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"price\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5040": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"price\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5041": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5042": {
+  "first": "```json\n{\n  \"service\": \"haircut\",\n  \"issue\": \"quality\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": "```json\n{\n  \"service\": \"haircut\",\n  \"issue\": \"quality\",\n  \"refund\": \"no\"\n}\n```",
+  "error": "ValueError: service='haircut' is not allowed"
+ },
+ "HP5043": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5044": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"late\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5045": {
+  "first": "```json\n{\n  \"service\": \"salon\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5046": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5047": {
+  "first": "```json\n{\n  \"service\": \"salon\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5048": {
+  "first": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "error": "ValueError: service='hair salon' is not allowed"
+ },
+ "HP5049": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5050": {
+  "first": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"yes\"\n}\n```",
+  "error": "ValueError: service='hair salon' is not allowed"
+ },
+ "HP5051": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5052": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5053": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"quality\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5054": {
+  "first": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"price\",\n  \"refund\": \"no\"\n}\n```",
+  "error": "ValueError: service='hair salon' is not allowed"
+ },
+ "HP5055": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5056": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5057": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5058": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5059": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5060": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5061": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"late\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5062": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"late\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5063": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"late\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5064": {
+  "first": "```json\n{\n  \"service\": \"salon\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5065": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5066": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"quality\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5067": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5068": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5069": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"late\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5070": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5071": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5072": {
+  "first": "```json\n{\n  \"service\": \"salon\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5073": {
+  "first": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"yes\"\n}\n```",
+  "error": "ValueError: service='hair salon' is not allowed"
+ },
+ "HP5074": {
+  "first": "```json\n{\n  \"service\": \"salon\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5075": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"late\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5076": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5077": {
+  "first": "```json\n{\n  \"service\": \"salon\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5078": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5079": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5080": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"late\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5081": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"price\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5082": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5083": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"late\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5084": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"quality\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5085": {
+  "first": "```json\n{\n  \"service\": \"salon\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5086": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5087": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5088": {
+  "first": "```json\n{\n  \"service\": \"salon\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5089": {
+  "first": "```json\n{\n  \"service\": \"salon\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5090": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5091": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"quality\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5092": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5093": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5094": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5095": {
+  "first": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"price\",\n  \"refund\": \"no\"\n}\n```",
+  "error": "ValueError: service='hair salon' is not allowed"
+ },
+ "HP5096": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5097": {
+  "first": "```json\n{\n  \"service\": \"salon\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5098": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5099": {
+  "first": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "error": "ValueError: service='hair salon' is not allowed"
+ },
+ "HP5100": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5101": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5102": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5103": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5104": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"late\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5105": {
+  "first": "```json\n{\n  \"service\": \"plumbing\",\n  \"issue\": \"late\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5106": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5107": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5108": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5109": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5110": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5111": {
+  "first": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "error": "ValueError: service='hair salon' is not allowed"
+ },
+ "HP5112": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"late\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5113": {
+  "first": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "error": "ValueError: service='hair salon' is not allowed"
+ },
+ "HP5114": {
+  "first": "```json\n{\n  \"service\": \"salon\",\n  \"issue\": \"quality\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5115": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"price\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5116": {
+  "first": "```json\n{\n  \"service\": \"electrician\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": null
+ },
+ "HP5117": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"price\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5118": {
+  "first": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"quality\",\n  \"refund\": \"no\"\n}\n```",
+  "retry": "```json\n{\n  \"service\": \"hair salon\",\n  \"issue\": \"quality\",\n  \"refund\": \"no\"\n}\n```",
+  "error": "ValueError: service='hair salon' is not allowed"
+ },
+ "HP5119": {
+  "first": "```json\n{\n  \"service\": \"cleaning\",\n  \"issue\": \"late\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ },
+ "HP5120": {
+  "first": "```json\n{\n  \"service\": \"salon\",\n  \"issue\": \"behaviour\",\n  \"refund\": \"yes\"\n}\n```",
+  "retry": null
+ }
+}
