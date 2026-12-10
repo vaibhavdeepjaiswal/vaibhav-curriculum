@@ -1,0 +1,121 @@
+order_id,outlet,day,hour,item,qty,unit_price,unit_cost
+TT9001,Connaught Place,Fri,18,Ginger lemon tea,4,90,25
+TT9002,Connaught Place,Wed,8,Samosa,3,40,22
+TT9003,Saket,Tue,13,Poha,3,110,45
+TT9004,Saket,Sun,10,Ginger lemon tea,3,90,25
+TT9005,Noida Sec 18,Fri,12,Poha,3,110,45
+TT9006,Saket,Fri,18,Kulhad chai,4,80,30
+TT9007,Noida Sec 18,Thu,10,Poha,2,110,45
+TT9008,Noida Sec 18,Sun,8,Samosa,4,40,22
+TT9009,Saket,Mon,9,Masala chai,3,60,18
+TT9010,Connaught Place,Wed,18,Bun maska,4,70,28
+TT9011,Noida Sec 18,Tue,18,Samosa,4,40,22
+TT9012,Cyber Hub,Wed,9,Bun maska,1,55,28
+TT9013,Noida Sec 18,Wed,9,Masala chai,3,60,18
+TT9014,Connaught Place,Wed,13,Kulhad chai,2,80,30
+TT9015,Connaught Place,Sat,8,Masala chai,1,60,18
+TT9016,Saket,Mon,17,Poha,2,110,45
+TT9017,Noida Sec 18,Fri,10,Kulhad chai,2,80,30
+TT9018,Saket,Tue,10,Kulhad chai,3,80,30
+TT9019,Noida Sec 18,Tue,13,Ginger lemon tea,3,90,25
+TT9020,Cyber Hub,Fri,10,Masala chai,3,45,18
+TT9021,Noida Sec 18,Mon,18,Poha,2,110,45
+TT9022,Connaught Place,Sun,12,Bun maska,4,70,28
+TT9023,Noida Sec 18,Mon,8,Poha,4,110,45
+TT9024,Noida Sec 18,Fri,8,Kulhad chai,3,80,30
+TT9025,Connaught Place,Tue,17,Kulhad chai,3,80,30
+TT9026,Saket,Tue,13,Masala chai,4,60,18
+TT9027,Saket,Thu,12,Bun maska,1,70,28
+TT9028,Cyber Hub,Thu,9,Kulhad chai,2,65,30
+TT9029,Connaught Place,Thu,13,Samosa,3,40,22
+TT9030,Connaught Place,Wed,13,Samosa,3,40,22
+TT9031,Cyber Hub,Sun,17,Poha,3,110,45
+TT9032,Saket,Wed,10,Masala chai,3,60,18
+TT9033,Saket,Tue,9,Poha,4,110,45
+TT9034,Connaught Place,Tue,10,Ginger lemon tea,3,90,25
+TT9035,Cyber Hub,Tue,9,Ginger lemon tea,4,75,25
+TT9036,Connaught Place,Sun,13,Kulhad chai,2,80,30
+TT9037,Connaught Place,Thu,17,Ginger lemon tea,2,90,25
+TT9038,Saket,Sun,9,Masala chai,4,60,18
+TT9039,Connaught Place,Thu,8,Ginger lemon tea,1,90,25
+TT9040,Connaught Place,Wed,10,Bun maska,4,70,28
+TT9041,Noida Sec 18,Sun,8,Samosa,4,40,22
+TT9042,Cyber Hub,Tue,10,Bun maska,4,55,28
+TT9043,Noida Sec 18,Fri,18,Masala chai,4,60,18
+TT9044,Saket,Mon,12,Samosa,2,40,22
+TT9045,Noida Sec 18,Sun,9,Bun maska,4,70,28
+TT9046,Cyber Hub,Sun,16,Ginger lemon tea,2,90,25
+TT9047,Saket,Sat,8,Poha,4,110,45
+TT9048,Cyber Hub,Thu,17,Ginger lemon tea,3,90,25
+TT9049,Connaught Place,Thu,10,Ginger lemon tea,2,90,25
+TT9050,Saket,Fri,16,Kulhad chai,2,80,30
+TT9051,Noida Sec 18,Wed,8,Kulhad chai,2,80,30
+TT9052,Noida Sec 18,Sun,13,Ginger lemon tea,4,90,25
+TT9053,Connaught Place,Mon,9,Poha,2,110,45
+TT9054,Cyber Hub,Tue,12,Bun maska,2,70,28
+TT9055,Noida Sec 18,Tue,10,Masala chai,3,60,18
+TT9056,Cyber Hub,Sun,10,Poha,2,110,45
+TT9057,Saket,Fri,12,Bun maska,2,70,28
+TT9058,Saket,Sat,13,Samosa,3,40,22
+TT9059,Connaught Place,Wed,17,Bun maska,4,70,28
+TT9060,Saket,Sun,9,Masala chai,3,60,18
+TT9061,Noida Sec 18,Fri,17,Samosa,2,40,22
+TT9062,Cyber Hub,Thu,8,Kulhad chai,4,65,30
+TT9063,Cyber Hub,Fri,17,Ginger lemon tea,1,90,25
+TT9064,Saket,Wed,13,Poha,4,110,45
+TT9065,Cyber Hub,Tue,16,Bun maska,2,70,28
+TT9066,Noida Sec 18,Sat,9,Samosa,4,40,22
+TT9067,Connaught Place,Sat,17,Kulhad chai,4,80,30
+TT9068,Noida Sec 18,Sat,8,Kulhad chai,3,80,30
+TT9069,Noida Sec 18,Wed,12,Kulhad chai,1,80,30
+TT9070,Saket,Wed,12,Poha,2,110,45
+TT9071,Cyber Hub,Wed,8,Kulhad chai,2,65,30
+TT9072,Saket,Mon,17,Poha,2,110,45
+TT9073,Saket,Wed,18,Masala chai,1,60,18
+TT9074,Connaught Place,Fri,8,Kulhad chai,2,80,30
+TT9075,Connaught Place,Tue,12,Samosa,3,40,22
+TT9076,Noida Sec 18,Sun,9,Masala chai,1,60,18
+TT9077,Saket,Sat,18,Ginger lemon tea,2,90,25
+TT9078,Cyber Hub,Tue,10,Bun maska,1,55,28
+TT9079,Saket,Wed,17,Samosa,3,40,22
+TT9080,Saket,Wed,10,Poha,2,110,45
+TT9081,Connaught Place,Mon,12,Masala chai,4,60,18
+TT9082,Cyber Hub,Sun,10,Poha,3,110,45
+TT9083,Saket,Tue,12,Masala chai,2,60,18
+TT9084,Cyber Hub,Sun,13,Bun maska,4,70,28
+TT9085,Noida Sec 18,Thu,16,Samosa,1,40,22
+TT9086,Connaught Place,Tue,8,Ginger lemon tea,4,90,25
+TT9087,Noida Sec 18,Sun,16,Poha,4,110,45
+TT9088,Cyber Hub,Fri,10,Masala chai,2,45,18
+TT9089,Noida Sec 18,Sun,9,Poha,1,110,45
+TT9090,Saket,Thu,9,Masala chai,3,60,18
+TT9091,Connaught Place,Sat,17,Samosa,3,40,22
+TT9092,Cyber Hub,Sun,10,Kulhad chai,1,80,30
+TT9093,Noida Sec 18,Sat,8,Kulhad chai,4,80,30
+TT9094,Noida Sec 18,Mon,9,Poha,2,110,45
+TT9095,Noida Sec 18,Tue,8,Bun maska,3,70,28
+TT9096,Noida Sec 18,Sat,10,Samosa,3,40,22
+TT9097,Noida Sec 18,Thu,17,Samosa,4,40,22
+TT9098,Connaught Place,Sat,18,Bun maska,3,70,28
+TT9099,Noida Sec 18,Thu,17,Kulhad chai,1,80,30
+TT9100,Noida Sec 18,Thu,17,Bun maska,1,70,28
+TT9101,Saket,Sun,9,Bun maska,4,70,28
+TT9102,Connaught Place,Sat,16,Kulhad chai,1,80,30
+TT9103,Saket,Wed,12,Ginger lemon tea,2,90,25
+TT9104,Noida Sec 18,Wed,10,Bun maska,2,70,28
+TT9105,Connaught Place,Wed,9,Kulhad chai,1,80,30
+TT9106,Cyber Hub,Thu,9,Samosa,2,25,22
+TT9107,Saket,Mon,16,Bun maska,3,70,28
+TT9108,Cyber Hub,Tue,16,Kulhad chai,4,80,30
+TT9109,Connaught Place,Fri,10,Bun maska,1,70,28
+TT9110,Cyber Hub,Thu,13,Bun maska,1,70,28
+TT9111,Cyber Hub,Tue,17,Samosa,3,40,22
+TT9112,Saket,Mon,17,Poha,2,110,45
+TT9113,Connaught Place,Sat,10,Masala chai,2,60,18
+TT9114,Saket,Sun,10,Ginger lemon tea,3,90,25
+TT9115,Saket,Wed,10,Samosa,1,40,22
+TT9116,Noida Sec 18,Sun,13,Ginger lemon tea,3,90,25
+TT9117,Cyber Hub,Sat,13,Samosa,4,40,22
+TT9118,Connaught Place,Sat,12,Samosa,3,40,22
+TT9119,Saket,Mon,9,Kulhad chai,1,80,30
+TT9120,Cyber Hub,Wed,10,Poha,3,95,45
