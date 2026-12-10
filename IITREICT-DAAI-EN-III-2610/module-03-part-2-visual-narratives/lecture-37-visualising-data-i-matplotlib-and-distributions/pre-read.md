@@ -46,7 +46,7 @@ By the end of this session, you will be able to:
 
 ### <span style="color:#2F7DDE">Why You Are Learning This Topic</span>
 
-Mr. Bose runs evening maths tuition in Siliguri. His morning and evening batches took the same test. Both batches have an average of 60 out of 100. He sketches the marks on squared paper. The morning batch sits near 60. The evening batch has a cluster near 35 and another near 85.
+Mr. Bose runs evening maths tuition in Siliguri. The morning and evening batches took the same test. Both batches have an average of 60 out of 100. Mr. Bose sketches the marks on squared paper. The morning batch sits near 60. The evening batch has a cluster near 35 and another near 85.
 
 A <span style="color:#D9660B">**distribution**</span> means how the values are spread out, from the lowest to the highest.
 

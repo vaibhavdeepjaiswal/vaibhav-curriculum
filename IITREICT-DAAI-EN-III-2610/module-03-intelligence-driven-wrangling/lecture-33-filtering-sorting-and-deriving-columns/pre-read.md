@@ -46,7 +46,7 @@ By the end of this session, you will be able to:
 
 ### <span style="color:#2F7DDE">Why You Are Learning This Topic</span>
 
-Kavya has saved ₹20,000 for a new phone. Her cousin sends a list of six phones from a shop in Ranchi. She wants at least 128 GB of storage and the longest battery life she can get. She crosses out phones, then puts the rest in order. Last, she works out the price of each GB of storage.
+Kavya has saved ₹20,000 for a new phone. A cousin sends a list of six phones from a shop in Ranchi. Kavya wants at least 128 GB of storage and the longest battery life possible. Kavya crosses out phones, then puts the rest in order. Last comes the price of each GB of storage.
 
 A <span style="color:#D9660B">**derived column**</span> means a new column worked out from columns you already have.
 

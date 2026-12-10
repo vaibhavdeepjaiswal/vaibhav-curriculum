@@ -46,7 +46,7 @@ By the end of this session, you will be able to:
 
 ### <span style="color:#2F7DDE">Why You Are Learning This Topic</span>
 
-Salim sells ice cream from a cart on Puri beach. Each evening he writes the day's top temperature and the cups sold. He also notes which flavour each customer picked. His nephew says mango sells best. Salim thinks mango only sells on the hottest days.
+Salim sells ice cream from a cart on Puri beach. Each evening Salim writes the day's top temperature and the cups sold, and notes which flavour each customer picked. A nephew says mango sells best. Salim thinks mango only sells on the hottest days.
 
 A <span style="color:#D9660B">**correlation**</span> means a number that shows how closely two measures rise or fall together.
 

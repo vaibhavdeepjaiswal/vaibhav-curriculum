@@ -46,7 +46,7 @@ By the end of this session, you will be able to:
 
 ### <span style="color:#2F7DDE">Why You Are Learning This Topic</span>
 
-Meera's family in Indore is planning her brother's wedding. Guests reply on an online form. A few guests leave the meal choice blank. Others press Submit twice. The caterer charges for each plate, so the count must be right.
+Meera's family in Indore is planning a wedding. Guests reply on an online form. A few guests leave the meal choice blank. Others press Submit twice. The caterer charges for each plate, so the count must be right.
 
 A <span style="color:#D9660B">**missing value**</span> means a cell with no answer in it.
 
