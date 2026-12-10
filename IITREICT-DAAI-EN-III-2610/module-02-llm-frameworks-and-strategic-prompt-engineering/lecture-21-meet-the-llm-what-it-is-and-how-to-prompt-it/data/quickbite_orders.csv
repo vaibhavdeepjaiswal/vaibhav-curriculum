@@ -1,0 +1,121 @@
+order_id,area,cuisine,delivery_min,rating
+QB7001,HSR Layout,Chinese,34,4
+QB7002,Jayanagar,Chinese,27,5
+QB7003,Indiranagar,Chinese,28,4
+QB7004,Whitefield,North Indian,37,3
+QB7005,Koramangala,South Indian,27,5
+QB7006,HSR Layout,Desserts,29,4
+QB7007,Jayanagar,Biryani,28,4
+QB7008,Indiranagar,Desserts,23,5
+QB7009,Whitefield,Chinese,38,3
+QB7010,Koramangala,Biryani,43,3
+QB7011,HSR Layout,South Indian,32,4
+QB7012,Jayanagar,Pizza,33,4
+QB7013,Indiranagar,Desserts,31,5
+QB7014,Whitefield,Chinese,38,3
+QB7015,Koramangala,Desserts,41,3
+QB7016,HSR Layout,Biryani,31,4
+QB7017,Jayanagar,Chinese,34,4
+QB7018,Indiranagar,Biryani,39,3
+QB7019,Whitefield,North Indian,37,3
+QB7020,Koramangala,Pizza,36,3
+QB7021,HSR Layout,Pizza,28,4
+QB7022,Jayanagar,Desserts,33,4
+QB7023,Indiranagar,North Indian,32,4
+QB7024,Whitefield,Desserts,38,3
+QB7025,Koramangala,Desserts,31,5
+QB7026,HSR Layout,Chinese,34,3
+QB7027,Jayanagar,Chinese,25,5
+QB7028,Indiranagar,Chinese,35,5
+QB7029,Whitefield,Biryani,38,3
+QB7030,Koramangala,North Indian,35,4
+QB7031,HSR Layout,South Indian,34,4
+QB7032,Jayanagar,North Indian,31,3
+QB7033,Indiranagar,Pizza,24,4
+QB7034,Whitefield,South Indian,41,3
+QB7035,Koramangala,Pizza,48,2
+QB7036,HSR Layout,North Indian,29,4
+QB7037,Jayanagar,Chinese,26,5
+QB7038,Indiranagar,Pizza,32,4
+QB7039,Whitefield,Biryani,41,3
+QB7040,Koramangala,Desserts,29,4
+QB7041,HSR Layout,Biryani,28,4
+QB7042,Jayanagar,Biryani,28,4
+QB7043,Indiranagar,Biryani,29,4
+QB7044,Whitefield,Pizza,34,4
+QB7045,Koramangala,Biryani,56,2
+QB7046,HSR Layout,Biryani,37,3
+QB7047,Jayanagar,South Indian,31,4
+QB7048,Indiranagar,Desserts,27,5
+QB7049,Whitefield,South Indian,41,4
+QB7050,Koramangala,South Indian,39,3
+QB7051,HSR Layout,Pizza,33,5
+QB7052,Jayanagar,North Indian,31,4
+QB7053,Indiranagar,Pizza,27,5
+QB7054,Whitefield,Chinese,35,4
+QB7055,Koramangala,Pizza,36,3
+QB7056,HSR Layout,North Indian,33,5
+QB7057,Jayanagar,Pizza,32,4
+QB7058,Indiranagar,Desserts,38,3
+QB7059,Whitefield,Desserts,40,3
+QB7060,Koramangala,Chinese,25,5
+QB7061,HSR Layout,Chinese,36,3
+QB7062,Jayanagar,Chinese,33,4
+QB7063,Indiranagar,Chinese,29,4
+QB7064,Whitefield,Chinese,36,4
+QB7065,Koramangala,South Indian,30,4
+QB7066,HSR Layout,South Indian,27,5
+QB7067,Jayanagar,Chinese,29,4
+QB7068,Indiranagar,Pizza,26,5
+QB7069,Whitefield,Chinese,41,3
+QB7070,Koramangala,North Indian,24,5
+QB7071,HSR Layout,Pizza,31,4
+QB7072,Jayanagar,Desserts,27,5
+QB7073,Indiranagar,Biryani,34,4
+QB7074,Whitefield,Desserts,37,3
+QB7075,Koramangala,North Indian,48,1
+QB7076,HSR Layout,Biryani,37,3
+QB7077,Jayanagar,Chinese,23,5
+QB7078,Indiranagar,Pizza,31,4
+QB7079,Whitefield,North Indian,35,4
+QB7080,Koramangala,South Indian,32,4
+QB7081,HSR Layout,North Indian,34,3
+QB7082,Jayanagar,North Indian,34,5
+QB7083,Indiranagar,Pizza,24,4
+QB7084,Whitefield,North Indian,38,3
+QB7085,Koramangala,North Indian,30,4
+QB7086,HSR Layout,Chinese,32,3
+QB7087,Jayanagar,Pizza,34,4
+QB7088,Indiranagar,Chinese,23,5
+QB7089,Whitefield,Pizza,34,4
+QB7090,Koramangala,South Indian,56,2
+QB7091,HSR Layout,North Indian,36,3
+QB7092,Jayanagar,Pizza,25,5
+QB7093,Indiranagar,Biryani,35,4
+QB7094,Whitefield,Desserts,40,3
+QB7095,Koramangala,South Indian,40,3
+QB7096,HSR Layout,South Indian,33,4
+QB7097,Jayanagar,Chinese,23,5
+QB7098,Indiranagar,Biryani,35,4
+QB7099,Whitefield,Pizza,34,4
+QB7100,Koramangala,Pizza,39,4
+QB7101,HSR Layout,South Indian,33,4
+QB7102,Jayanagar,Desserts,30,4
+QB7103,Indiranagar,North Indian,28,4
+QB7104,Whitefield,Chinese,37,3
+QB7105,Koramangala,Pizza,30,4
+QB7106,HSR Layout,North Indian,34,4
+QB7107,Jayanagar,South Indian,31,4
+QB7108,Indiranagar,Desserts,29,4
+QB7109,Whitefield,Biryani,33,4
+QB7110,Koramangala,Chinese,41,3
+QB7111,HSR Layout,Biryani,30,4
+QB7112,Jayanagar,Desserts,26,5
+QB7113,Indiranagar,Desserts,29,4
+QB7114,Whitefield,Biryani,34,4
+QB7115,Koramangala,Pizza,27,5
+QB7116,HSR Layout,Desserts,36,3
+QB7117,Jayanagar,Biryani,32,4
+QB7118,Indiranagar,North Indian,30,4
+QB7119,Whitefield,Desserts,41,3
+QB7120,Koramangala,Desserts,18,5
