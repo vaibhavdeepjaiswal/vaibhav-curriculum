@@ -1,0 +1,121 @@
+name,area,cuisine,rating,votes,cost_for_two,online_order,book_table
+Brew Corner,Jayanagar,South Indian,4.0,1687,700,No,No
+Brew Corner,HSR Layout,North Indian,3.7,37,"1,000",No,No
+Green Cafe,Whitefield,Desserts,4.0,1951,800,No,No
+Royal Point,HSR Layout,Pizza,3.8,1498,700,Yes,Yes
+Spice Hub,HSR Layout,Cafe,3.5,1295,600,Yes,Yes
+Dragon Junction,Whitefield,South Indian,3.4,1092,500,No,Yes
+Udupi Hub,Koramangala,Pizza,NEW,6,"2,000",Yes,No
+Tandoor Corner,Koramangala,North Indian,NEW,14,400,Yes,No
+Crust House,Whitefield,Biryani,4.5,2253,700,No,No
+Sugar Corner,Indiranagar,Cafe,4.3,1420,800,No,No
+Coastal Point,Koramangala,Desserts,4.6,752,"25,000",No,No
+Green Cafe,HSR Layout,Pizza,3.2,124,"2,000",Yes,Yes
+Crust Kitchen,Koramangala,North Indian,3.7,1940,600,Yes,No
+Brew Table,Indiranagar,Desserts,3.2,538,"1,200",Yes,Yes
+Dragon Table,Jayanagar,South Indian,3.4,1917,300,Yes,Yes
+Coastal Table,Whitefield,Desserts,3.7,393,"1,500",Yes,Yes
+Masala Corner,Indiranagar,North Indian,4.2,1585,600,Yes,No
+Udupi Junction,Koramangala,North Indian,4.0,1723,600,Yes,No
+Royal Express,Jayanagar,North Indian,3.5,1296,"2,000",No,No
+Royal Hub,Whitefield,Cafe,4.2,777,400,Yes,Yes
+Masala Corner,Whitefield,South Indian,3.1,1965,600,No,No
+Biryani Point,Jayanagar,Chinese,3.9,2176,300,Yes,No
+Coastal Junction,Whitefield,North Indian,3.4,486,800,No,No
+Sugar Corner,Koramangala,Chinese,3.2,1658,300,Yes,No
+Dragon Junction,HSR Layout,South Indian,4.0,1620,500,Yes,No
+Spice Express,Whitefield,Biryani,4.2,266,"1,200",No,Yes
+Crust House,HSR Layout,Cafe,3.8,1905,500,No,No
+Coastal Corner,Jayanagar,,4.5,1091,300,Yes,No
+Masala Express,Jayanagar,Chinese,4.7,1498,700,No,Yes
+Masala House,Jayanagar,Desserts,3.4,1533,600,No,No
+Sugar Express,HSR Layout,South Indian,3.9,875,300,Yes,Yes
+Biryani Corner,Koramangala,Biryani,3.2,340,"1,500",No,Yes
+Spice Hub,Whitefield,Chinese,3.7,1380,"1,200",Yes,Yes
+Green Junction,HSR Layout,Desserts,4.2,409,300,No,Yes
+Green House,Whitefield,Chinese,3.7,1022,"1,000",No,Yes
+Green Garden,Jayanagar,Desserts,4.5,1959,300,Yes,No
+Udupi Point,Jayanagar,Cafe,3.8,975,"1,000",No,Yes
+Coastal Garden,HSR Layout,Chinese,-,1507,"1,500",No,No
+Tandoor Hub,Koramangala,Chinese,3.7,1178,"2,000",No,Yes
+Biryani Junction,Whitefield,Cafe,3.4,1138,"1,000",Yes,No
+Crust Corner,HSR Layout,Chinese,3.4,1185,600,No,Yes
+Masala Cafe,Koramangala,Chinese,4.5,2287,"1,000",No,Yes
+Spice Garden,Jayanagar,Chinese,3.6,380,"2,000",No,No
+Brew Express,Koramangala,Cafe,NEW,0,"1,000",No,No
+Biryani Kitchen,Koramangala,Biryani,3.1,1612,"1,000",No,Yes
+Coastal Kitchen,Whitefield,Cafe,4.3,2059,"1,000",No,Yes
+Spice Table,HSR Layout,Cafe,3.7,1657,700,Yes,No
+Coastal Kitchen,Jayanagar,,4.4,1180,"1,500",Yes,Yes
+Biryani Garden,Jayanagar,South Indian,NEW,12,"1,200",No,No
+Spice Garden,HSR Layout,Chinese,3.9,1410,"1,200",Yes,No
+Tandoor Hub,HSR Layout,Chinese,3.1,2081,400,Yes,Yes
+Green Table,Jayanagar,Cafe,4.1,2324,"1,500",No,Yes
+Crust Corner,Whitefield,Chinese,4.8,1047,600,Yes,No
+Crust House,Koramangala,South Indian,4.5,400,"1,500",No,Yes
+Dragon Kitchen,Jayanagar,Cafe,3.3,1705,700,Yes,No
+Udupi Cafe,Whitefield,Pizza,3.3,1906,700,No,Yes
+Spice Table,Indiranagar,,3.7,1357,"1,500",No,No
+Green Kitchen,Indiranagar,Biryani,4.7,2138,"1,500",No,No
+Dragon Point,Jayanagar,Cafe,3.0,1290,500,Yes,No
+Masala Junction,Koramangala,Desserts,4.3,949,500,No,Yes
+Green Garden,Koramangala,Pizza,3.5,2155,700,No,No
+Tandoor Junction,Whitefield,North Indian,3.6,2248,700,Yes,Yes
+Brew Table,HSR Layout,Biryani,3.2,1602,"1,200",Yes,Yes
+Spice Junction,Whitefield,Pizza,4.2,1322,"1,500",No,No
+Biryani Hub,Jayanagar,Desserts,4.5,51,500,Yes,Yes
+Dragon Garden,Koramangala,Chinese,3.8,2098,"1,500",No,No
+Dragon Point,Koramangala,South Indian,3.3,1768,800,No,Yes
+Biryani Hub,Koramangala,Chinese,3.2,1535,"2,000",Yes,No
+Masala Hub,Indiranagar,Pizza,3.6,1644,"1,000",Yes,Yes
+Udupi Table,Whitefield,Cafe,4.6,2117,"1,000",Yes,Yes
+Dragon House,Indiranagar,Desserts,4.7,1926,"2,000",No,Yes
+Biryani Corner,Indiranagar,North Indian,4.0,1845,"1,000",No,Yes
+Royal Junction,HSR Layout,Pizza,3.9,661,500,Yes,No
+Brew Point,HSR Layout,Pizza,NEW,0,300,No,No
+Masala Point,Indiranagar,Biryani,3.9,2107,"1,200",No,No
+Spice Kitchen,HSR Layout,Cafe,4.1,1218,300,Yes,No
+Coastal Corner,Jayanagar,,4.5,1091,300,Yes,No
+Sugar Express,Whitefield,Desserts,4.5,950,600,Yes,Yes
+Dragon Express,HSR Layout,South Indian,3.6,2175,"1,000",Yes,Yes
+Brew Junction,Jayanagar,Biryani,3.2,321,400,Yes,Yes
+Coastal Corner,HSR Layout,North Indian,4.2,615,800,No,Yes
+Coastal Express,Indiranagar,South Indian,3.2,1706,600,No,Yes
+Masala Garden,Jayanagar,South Indian,NEW,5,700,No,Yes
+Royal Hub,HSR Layout,Desserts,4.0,2174,300,Yes,No
+Crust Express,Koramangala,Pizza,3.7,949,"1,000",No,No
+Green Junction,Jayanagar,Cafe,NEW,14,400,No,No
+Green Cafe,Jayanagar,Cafe,4.7,436,"1,500",Yes,No
+Dragon Table,Indiranagar,Biryani,3.6,1565,700,No,Yes
+Udupi Corner,Jayanagar,Chinese,3.1,1671,"1,500",No,No
+Brew House,Jayanagar,Biryani,3.7,1612,"1,200",Yes,Yes
+Udupi Express,Whitefield,Cafe,3.6,1951,400,Yes,Yes
+Brew Junction,Jayanagar,Biryani,3.2,321,400,Yes,Yes
+Tandoor Point,HSR Layout,Chinese,4.3,960,300,Yes,No
+Tandoor Hub,Indiranagar,North Indian,4.7,1675,"1,200",No,Yes
+Coastal Cafe,Koramangala,Cafe,3.4,1983,600,No,Yes
+Royal Corner,Whitefield,Desserts,4.1,2297,"1,500",Yes,Yes
+Brew Cafe,Jayanagar,Pizza,4.0,691,"1,000",No,No
+Dragon Corner,Indiranagar,Desserts,3.3,1073,"1,200",Yes,No
+Brew House,HSR Layout,Biryani,-,2345,"2,000",Yes,Yes
+Masala Corner,HSR Layout,North Indian,4.4,976,500,Yes,Yes
+Tandoor House,Koramangala,Chinese,4.1,1107,"1,500",Yes,Yes
+Spice Corner,Koramangala,Biryani,4.3,1719,300,Yes,Yes
+Green Table,Koramangala,,3.4,900,"1,000",Yes,No
+Spice Hub,Koramangala,Pizza,3.3,2028,"1,500",Yes,Yes
+Spice House,Jayanagar,Desserts,4.4,1463,"1,200",No,Yes
+Royal House,Jayanagar,Desserts,4.8,2058,"1,000",Yes,Yes
+Green Garden,HSR Layout,North Indian,4.4,622,"1,000",No,No
+Spice Cafe,Koramangala,Pizza,3.5,63,700,Yes,No
+Spice Junction,HSR Layout,Biryani,3.6,2044,800,Yes,Yes
+Masala Corner,Jayanagar,Pizza,3.0,1485,500,No,Yes
+Biryani House,Jayanagar,North Indian,4.2,979,600,Yes,Yes
+Crust Point,Indiranagar,Desserts,3.4,417,300,No,Yes
+Royal Garden,HSR Layout,Cafe,4.3,1546,300,No,Yes
+Royal Junction,HSR Layout,Pizza,3.9,661,500,Yes,No
+Green Table,Whitefield,North Indian,3.5,2055,300,No,Yes
+Biryani Hub,HSR Layout,South Indian,3.9,1160,500,No,Yes
+Royal Kitchen,Whitefield,South Indian,3.7,1738,400,Yes,Yes
+Dragon Cafe,Koramangala,Biryani,4.8,1632,"1,000",Yes,No
+Biryani Table,Koramangala,Biryani,4.2,1315,400,Yes,Yes
+Udupi House,Koramangala,Biryani,4.3,1713,300,No,No
