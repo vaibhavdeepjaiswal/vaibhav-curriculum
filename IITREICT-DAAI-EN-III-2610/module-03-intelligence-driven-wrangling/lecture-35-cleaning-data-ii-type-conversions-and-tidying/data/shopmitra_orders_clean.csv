@@ -1,0 +1,121 @@
+order_id,order_date,state,payment,qty,amount_rs,returned
+MS-90100,2026-10-31,Tamil Nadu,COD,1,799,False
+MS-90101,2026-11-21,Maharashtra,COD,1,599,False
+MS-90102,2026-10-30,Uttar Pradesh,Prepaid,2,2198,False
+MS-90103,2026-10-26,Uttar Pradesh,COD,3,1347,False
+MS-90104,2026-11-19,Maharashtra,COD,1,899,False
+MS-90105,2026-10-03,Maharashtra,COD,3,3297,True
+MS-90106,2026-11-25,Maharashtra,Prepaid,3,1047,False
+MS-90107,2026-10-24,Maharashtra,COD,3,2397,False
+MS-90108,2026-11-13,Tamil Nadu,Prepaid,2,898,False
+MS-90109,2026-10-15,Maharashtra,COD,2,2198,False
+MS-90110,2026-10-29,Maharashtra,Prepaid,3,897,False
+MS-90111,2026-11-19,Maharashtra,COD,1,799,False
+MS-90112,2026-11-07,Uttar Pradesh,COD,1,1499,True
+MS-90113,2026-10-16,Uttar Pradesh,Prepaid,1,799,False
+MS-90114,2026-10-03,Karnataka,Prepaid,3,1047,False
+MS-90115,2026-11-25,Maharashtra,Prepaid,2,2998,False
+MS-90116,2026-11-26,Tamil Nadu,COD,3,3297,False
+MS-90117,2026-10-18,Maharashtra,COD,2,998,False
+MS-90118,2026-11-04,Gujarat,COD,1,349,False
+MS-90119,2026-11-18,Uttar Pradesh,Prepaid,2,998,False
+MS-90120,2026-10-14,Gujarat,COD,2,2998,False
+MS-90121,2026-11-07,Gujarat,COD,1,499,False
+MS-90122,2026-11-24,Gujarat,COD,2,2598,False
+MS-90123,2026-11-21,Maharashtra,COD,3,3897,True
+MS-90124,2026-11-25,Gujarat,COD,1,299,False
+MS-90125,2026-11-17,Uttar Pradesh,COD,1,1099,True
+MS-90126,2026-11-22,Maharashtra,COD,1,349,False
+MS-90127,2026-10-04,Karnataka,COD,1,299,False
+MS-90128,2026-11-09,Maharashtra,COD,1,899,True
+MS-90129,2026-11-22,Maharashtra,COD,1,799,True
+MS-90130,2026-11-30,Tamil Nadu,Prepaid,2,1198,False
+MS-90131,2026-10-01,Gujarat,COD,1,799,True
+MS-90132,2026-10-17,Uttar Pradesh,Prepaid,2,2998,False
+MS-90133,2026-11-15,Uttar Pradesh,Prepaid,1,499,False
+MS-90134,2026-10-05,Gujarat,COD,2,598,True
+MS-90135,2026-10-19,Tamil Nadu,COD,3,2697,False
+MS-90136,2026-10-16,Tamil Nadu,Prepaid,2,1598,True
+MS-90137,2026-10-18,Tamil Nadu,COD,2,2998,False
+MS-90138,2026-10-07,Uttar Pradesh,Prepaid,1,899,False
+MS-90139,2026-10-06,Maharashtra,COD,2,2198,False
+MS-90140,2026-11-03,Maharashtra,Prepaid,2,1598,False
+MS-90141,2026-11-12,Karnataka,Prepaid,3,897,False
+MS-90142,2026-11-22,Uttar Pradesh,Prepaid,3,1347,False
+MS-90143,2026-11-21,Karnataka,COD,2,1798,False
+MS-90144,2026-10-26,Karnataka,COD,2,1798,True
+MS-90145,2026-10-31,Uttar Pradesh,COD,2,1798,False
+MS-90146,2026-11-14,Maharashtra,COD,2,1598,False
+MS-90147,2026-10-20,Tamil Nadu,Prepaid,1,1499,False
+MS-90148,2026-10-16,Maharashtra,COD,1,299,False
+MS-90149,2026-11-13,Gujarat,Prepaid,2,1598,False
+MS-90150,2026-10-12,Karnataka,COD,1,499,False
+MS-90151,2026-11-18,Maharashtra,Prepaid,1,1499,False
+MS-90152,2026-10-21,Gujarat,COD,1,449,True
+MS-90153,2026-10-30,Maharashtra,COD,2,1598,True
+MS-90154,2026-10-23,Maharashtra,COD,2,598,False
+MS-90155,2026-11-03,Tamil Nadu,COD,2,1198,False
+MS-90156,2026-11-04,Maharashtra,COD,3,3897,True
+MS-90157,2026-10-25,Maharashtra,Prepaid,2,698,False
+MS-90158,2026-11-16,Maharashtra,COD,3,3297,False
+MS-90159,2026-11-28,Gujarat,COD,1,449,True
+MS-90160,2026-10-04,Uttar Pradesh,COD,3,2397,True
+MS-90161,2026-11-22,Karnataka,COD,2,2598,False
+MS-90162,2026-10-05,Karnataka,COD,2,598,False
+MS-90163,2026-11-30,Uttar Pradesh,COD,1,499,False
+MS-90164,2026-10-28,Uttar Pradesh,COD,1,799,False
+MS-90165,2026-11-04,Uttar Pradesh,COD,1,599,True
+MS-90166,2026-11-02,Karnataka,COD,3,3297,True
+MS-90167,2026-10-02,Uttar Pradesh,COD,3,1047,True
+MS-90168,2026-11-12,Uttar Pradesh,COD,2,1198,False
+MS-90169,2026-11-07,Maharashtra,COD,1,599,True
+MS-90170,2026-10-25,Uttar Pradesh,COD,2,2198,False
+MS-90171,2026-10-31,Gujarat,COD,3,2697,False
+MS-90172,2026-11-14,Uttar Pradesh,COD,2,1598,True
+MS-90173,2026-11-18,Maharashtra,Prepaid,2,1598,False
+MS-90174,2026-10-23,Tamil Nadu,COD,1,799,False
+MS-90175,2026-10-02,Maharashtra,COD,2,1598,False
+MS-90176,2026-11-24,Gujarat,Prepaid,1,1099,False
+MS-90177,2026-10-23,Uttar Pradesh,COD,1,899,False
+MS-90178,2026-10-04,Maharashtra,COD,2,1798,True
+MS-90179,2026-11-22,Maharashtra,COD,2,2998,False
+MS-90180,2026-10-08,Uttar Pradesh,COD,2,598,True
+MS-90181,2026-10-21,Maharashtra,Prepaid,1,349,False
+MS-90182,2026-11-12,Maharashtra,COD,2,2998,True
+MS-90183,2026-11-06,Karnataka,COD,1,1499,False
+MS-90184,2026-10-05,Maharashtra,COD,2,998,True
+MS-90185,2026-11-30,Maharashtra,COD,1,599,True
+MS-90186,2026-10-28,Tamil Nadu,COD,1,799,True
+MS-90187,2026-11-25,Maharashtra,Prepaid,3,1347,False
+MS-90188,2026-10-18,Tamil Nadu,COD,3,897,False
+MS-90189,2026-11-21,Maharashtra,Prepaid,2,1198,False
+MS-90190,2026-11-17,Maharashtra,COD,1,599,True
+MS-90191,2026-11-30,Maharashtra,COD,2,998,False
+MS-90192,2026-11-17,Uttar Pradesh,COD,1,1499,False
+MS-90193,2026-10-30,Maharashtra,COD,1,1499,False
+MS-90194,2026-11-05,Maharashtra,COD,3,1797,False
+MS-90195,2026-11-04,Maharashtra,Prepaid,3,4497,False
+MS-90196,2026-11-28,Tamil Nadu,Prepaid,3,1047,False
+MS-90197,2026-11-04,Gujarat,COD,2,898,False
+MS-90198,2026-10-09,Gujarat,COD,3,897,False
+MS-90199,2026-10-25,Maharashtra,COD,1,299,False
+MS-90200,2026-11-21,Uttar Pradesh,Prepaid,3,2697,False
+MS-90201,2026-11-03,Maharashtra,COD,1,1499,True
+MS-90202,2026-10-10,Maharashtra,Prepaid,1,899,True
+MS-90203,2026-10-11,Maharashtra,COD,2,1598,False
+MS-90204,2026-11-21,Karnataka,COD,2,698,False
+MS-90205,2026-10-10,Maharashtra,Prepaid,3,1497,False
+MS-90206,2026-11-27,Maharashtra,Prepaid,1,299,False
+MS-90207,2026-11-01,Maharashtra,COD,1,299,False
+MS-90208,2026-10-04,Gujarat,COD,2,698,False
+MS-90209,2026-10-15,Maharashtra,COD,2,2198,False
+MS-90210,2026-11-01,Maharashtra,Prepaid,3,2397,False
+MS-90211,2026-11-15,Karnataka,COD,3,1047,True
+MS-90212,2026-11-02,Uttar Pradesh,Prepaid,1,899,False
+MS-90213,2026-10-05,Karnataka,COD,2,1798,False
+MS-90214,2026-10-24,Maharashtra,COD,1,449,True
+MS-90215,2026-10-11,Maharashtra,Prepaid,3,2697,False
+MS-90216,2026-10-01,Tamil Nadu,COD,1,349,False
+MS-90217,2026-10-12,Karnataka,COD,1,1099,True
+MS-90218,2026-10-12,Karnataka,COD,1,349,False
+MS-90219,2026-11-07,Maharashtra,COD,1,299,False

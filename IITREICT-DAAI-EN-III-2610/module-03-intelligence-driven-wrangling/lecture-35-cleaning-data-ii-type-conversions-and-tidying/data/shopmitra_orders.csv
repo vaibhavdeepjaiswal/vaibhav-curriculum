@@ -1,0 +1,121 @@
+Order ID, Order Date,Customer State,Amount (Rs),Qty,Payment Mode,Returned?
+MS-90100,31-10-2026,TN,Rs. 799,1,cod,No
+MS-90101,21-11-2026,Maharashtra,Rs. 599,1,Cash on Delivery,N
+MS-90102,30-10-2026,Uttar Pradesh,₹ 2198,2,Prepaid,No
+MS-90103,26-10-2026,Uttar Pradesh,"₹1,347",3 pcs,cod,no
+MS-90104,19-11-2026,Maharashtra,₹899,1,COD,No
+MS-90105,03-10-2026,maharashtra,"₹3,297",3,cod,Yes
+MS-90106,25-11-2026,Maharashtra,1047,3 pcs,Prepaid,no
+MS-90107,24-10-2026,Maharashtra,"₹2,397",3 pcs,Cash on Delivery,N
+MS-90108,13-11-2026,Tamil Nadu,₹898,2,prepaid,N
+MS-90109,15-10-2026,maharashtra,"₹2,198",2,COD,no
+MS-90110,29-10-2026,maharashtra,₹ 897,3,Prepaid,No
+MS-90111,19-11-2026,Maharashtra,Rs. 799,1,Cash on Delivery,no
+MS-90112,07-11-2026,UP,"₹1,499",1,Cash on Delivery,Y
+MS-90113,16-10-2026,uttar pradesh,Rs. 799,1,prepaid,No
+MS-90114,03-10-2026,Karnataka,₹ 1047,3,Prepaid,N
+MS-90115,25-11-2026,Maharastra,2998,2,UPI,N
+MS-90116,26-11-2026,tamil nadu,"₹3,297",3,cod,N
+MS-90117,18-10-2026,Maharashtra,₹998,2 pcs,Cash on Delivery,N
+MS-90118,04-11-2026,Gujarat,349,1,COD,N
+MS-90119,18-11-2026,uttar pradesh,₹ 998,2 pcs,UPI,no
+MS-90120,14-10-2026,Gujarat,"₹2,998",2,COD,No
+MS-90121,07-11-2026,Gujarat,499,1,COD,N
+MS-90122,24-11-2026,GJ,Rs. 2598,2 pcs,COD,N
+MS-90123,21-11-2026,Maharashtra,Rs. 3897,3,COD,yes
+MS-90124,25-11-2026,gujarat,₹299,1 pcs,Cash on Delivery,No
+MS-90125,17-11-2026,UP,₹ 1099,1,cod,Yes
+MS-90126,22-11-2026,Maharashtra,349,1,Cash on Delivery,N
+MS-90127,04-10-2026,Karnataka,₹299,1,COD,no
+MS-90128,09-11-2026,Maharastra,₹ 899,1,cod,Y
+MS-90129,22-11-2026,Maharashtra,799,1,Cash on Delivery,yes
+MS-90130,30-11-2026,Tamil Nadu,₹ 1198,2 pcs,UPI,no
+MS-90131,01-10-2026,gujarat,₹ 799,1,COD,yes
+MS-90132,17-10-2026,Uttar Pradesh,"₹2,998",2,UPI,No
+MS-90133,15-11-2026,Uttar Pradesh,₹ 499,1 pcs,prepaid,N
+MS-90134,05-10-2026,gujarat,598,2 pcs,COD,Y
+MS-90135,19-10-2026,Tamil Nadu,"₹2,697",3 pcs,cod,no
+MS-90136,16-10-2026,tamil nadu,"₹1,598",2,Prepaid,yes
+MS-90137,18-10-2026,Tamil Nadu,₹ 2998,2 pcs,cod,no
+MS-90138,07-10-2026,Uttar Pradesh,₹899,1,UPI,no
+MS-90139,06-10-2026,MH,₹ 2198,2 pcs,Cash on Delivery,no
+MS-90140,03-11-2026,Maharashtra,1598,2,prepaid,N
+MS-90141,12-11-2026,KA,₹897,3,Prepaid,no
+MS-90142,22-11-2026,Uttar Pradesh,₹ 1347,3 pcs,Prepaid,N
+MS-90143,21-11-2026, Karnataka,₹ 1798,2,cod,no
+MS-90144,26-10-2026,KA,1798,2,Cash on Delivery,yes
+MS-90145,31-10-2026,Uttar Pradesh,"₹1,798",2 pcs,Cash on Delivery,No
+MS-90146,14-11-2026,Maharashtra,Rs. 1598,2,Cash on Delivery,N
+MS-90147,20-10-2026,tamil nadu,Rs. 1499,1,prepaid,N
+MS-90148,16-10-2026,Maharashtra,Rs. 299,1,Cash on Delivery,N
+MS-90149,13-11-2026,Gujarat,1598,2,UPI,N
+MS-90150,12-10-2026,KA,Rs. 499,1 pcs,cod,No
+MS-90151,18-11-2026,MH,1499,1 pcs,UPI,N
+MS-90152,21-10-2026,Gujarat,Rs. 449,1,cod,Yes
+MS-90153,30-10-2026,Maharashtra,₹ 1598,2 pcs,COD,Yes
+MS-90154,23-10-2026,Maharashtra,Rs. 598,2,Cash on Delivery,N
+MS-90155,03-11-2026,Tamil Nadu,Rs. 1198,2 pcs,COD,no
+MS-90156,04-11-2026,maharashtra,"₹3,897",3,cod,Yes
+MS-90157,25-10-2026,Maharashtra,698,2,Prepaid,no
+MS-90158,16-11-2026,Maharashtra ,Rs. 3297,3,COD,no
+MS-90159,28-11-2026,Gujarat,₹449,1,Cash on Delivery,yes
+MS-90160,04-10-2026,UP,₹ 2397,3,Cash on Delivery,yes
+MS-90161,22-11-2026,karnataka,₹ 2598,2 pcs,COD,No
+MS-90162,05-10-2026,Karnataka,₹598,2,Cash on Delivery,no
+MS-90163,30-11-2026,Uttar Pradesh,₹499,1,COD,N
+MS-90164,28-10-2026,Uttar Pradesh,799,1,COD,No
+MS-90165,04-11-2026,Uttar Pradesh,₹599,1,Cash on Delivery,Y
+MS-90166,02-11-2026,karnataka,"₹3,297",3,cod,Y
+MS-90167,02-10-2026,uttar pradesh,₹ 1047,3,cod,Yes
+MS-90168,12-11-2026,uttar pradesh,Rs. 1198,2 pcs,cod,No
+MS-90169,07-11-2026,Maharashtra,599,1 pcs,cod,yes
+MS-90170,25-10-2026,uttar pradesh,"₹2,198",2,Cash on Delivery,no
+MS-90171,31-10-2026,Gujarat,2697,3 pcs,Cash on Delivery,no
+MS-90172,14-11-2026,Uttar Pradesh,"₹1,598",2,cod,Yes
+MS-90173,18-11-2026,Maharashtra,₹ 1598,2,UPI,no
+MS-90174,23-10-2026,Tamilnadu,799,1 pcs,COD,no
+MS-90175,02-10-2026,Maharashtra ,"₹1,598",2 pcs,COD,No
+MS-90176,24-11-2026,Gujarat,"₹1,099",1,prepaid,N
+MS-90177,23-10-2026,Uttar Pradesh,₹899,1,Cash on Delivery,no
+MS-90178,04-10-2026,Maharastra,Rs. 1798,2,cod,Y
+MS-90179,22-11-2026,Maharashtra,"₹2,998",2,cod,N
+MS-90180,08-10-2026,Uttar Pradesh,₹598,2,Cash on Delivery,yes
+MS-90181,21-10-2026,Maharashtra,₹349,1,UPI,no
+MS-90182,12-11-2026,Maharashtra,2998,2 pcs,COD,Yes
+MS-90183,06-11-2026,Karnataka,"₹1,499",1,cod,no
+MS-90184,05-10-2026,Maharashtra,₹998,2,cod,Yes
+MS-90185,30-11-2026,Maharashtra,₹599,1,COD,yes
+MS-90186,28-10-2026,TN,Rs. 799,1,cod,Yes
+MS-90187,25-11-2026,Maharashtra,₹ 1347,3 pcs,UPI,no
+MS-90188,18-10-2026,Tamil Nadu,₹897,3,Cash on Delivery,No
+MS-90189,21-11-2026,Maharashtra,Rs. 1198,2 pcs,prepaid,N
+MS-90190,17-11-2026,Maharashtra,Rs. 599,1 pcs,COD,Yes
+MS-90191,30-11-2026,Maharashtra,₹998,2,cod,N
+MS-90192,17-11-2026,Uttar Pradesh,1499,1 pcs,COD,No
+MS-90193,30-10-2026,Maharashtra,"₹1,499",1,cod,No
+MS-90194,05-11-2026,Maharashtra,Rs. 1797,3 pcs,COD,N
+MS-90195,04-11-2026,Maharashtra,"₹4,497",3,UPI,no
+MS-90196,28-11-2026,Tamil Nadu,₹ 1047,3 pcs,Prepaid,No
+MS-90197,04-11-2026,Gujarat,₹898,2,cod,No
+MS-90198,09-10-2026,Gujarat,₹897,3,cod,no
+MS-90199,25-10-2026,Maharashtra,₹299,1,cod,No
+MS-90200,21-11-2026,Uttar Pradesh,"₹2,697",3 pcs,UPI,N
+MS-90201,03-11-2026,Maharashtra,1499,1,Cash on Delivery,Y
+MS-90202,10-10-2026,Maharashtra,₹899,1,UPI,yes
+MS-90203,11-10-2026,Maharashtra,Rs. 1598,2,cod,No
+MS-90204,21-11-2026,karnataka,698,2,cod,No
+MS-90205,10-10-2026,Maharashtra,"₹1,497",3,Prepaid,N
+MS-90206,27-11-2026,Maharashtra,₹ 299,1 pcs,UPI,No
+MS-90207,01-11-2026,maharashtra,299,1,COD,No
+MS-90208,04-10-2026,Gujarat,698,2 pcs,cod,N
+MS-90209,15-10-2026,Maharashtra,Rs. 2198,2 pcs,cod,N
+MS-90210,01-11-2026,MH,2397,3,prepaid,N
+MS-90211,15-11-2026,Karnataka,1047,3,COD,Y
+MS-90212,02-11-2026,uttar pradesh,₹899,1,UPI,no
+MS-90213,05-10-2026,Karnataka,1798,2,Cash on Delivery,N
+MS-90214,24-10-2026,Maharashtra,₹449,1 pcs,cod,Yes
+MS-90215,11-10-2026,Maharastra,2697,3,prepaid,No
+MS-90216,01-10-2026,Tamil Nadu,Rs. 349,1,COD,N
+MS-90217,12-10-2026,karnataka,"₹1,099",1,cod,Y
+MS-90218,12-10-2026,Karnataka,Rs. 349,1,Cash on Delivery,no
+MS-90219,07-11-2026,Maharashtra,299,1 pcs,cod,no
