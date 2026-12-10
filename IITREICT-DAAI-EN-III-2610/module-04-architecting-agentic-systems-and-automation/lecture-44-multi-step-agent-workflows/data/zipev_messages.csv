@@ -1,0 +1,9 @@
+message_id,text,true_scooter_id,true_issue
+M1,My scooter ZS1042 battery drains from 100% to 40% in one short ride. Please help.,ZS1042,battery
+M2,Brakes on ZS1007 make a loud squeak when I stop.,ZS1007,brakes
+M3,"The app won't connect to my scooter, id ZS1088.",ZS1088,app
+M4,zs1015 battery not holding charge any more,ZS1015,battery
+M5,Charger light stays red and scooter ZS1063 does not charge.,ZS1063,charging
+M6,Scooter ZS 1101 battery dies overnight even when parked.,ZS1101,battery
+M7,ZS1042 front brake feels loose after the last service.,ZS1042,brakes
+M8,My ZS1088 shows battery 80% then switches off suddenly.,ZS1088,battery
