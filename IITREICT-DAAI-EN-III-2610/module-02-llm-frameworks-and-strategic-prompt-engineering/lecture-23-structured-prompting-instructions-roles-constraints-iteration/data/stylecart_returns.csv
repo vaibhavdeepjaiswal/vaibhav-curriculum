@@ -1,0 +1,121 @@
+week,category,orders,returns,top_reason
+2026-W37,Jeans,291,66,size too small
+2026-W37,Kurtas,270,59,colour differs from photo
+2026-W37,Sneakers,349,58,fit not as expected
+2026-W37,T-shirts,209,19,looks different from photo
+2026-W37,Sarees,617,66,size too small
+2026-W37,Dresses,420,82,looks different from photo
+2026-W37,Jackets,353,38,fit not as expected
+2026-W37,Watches,357,10,colour differs from photo
+2026-W37,Handbags,300,24,damaged in transit
+2026-W37,Sunglasses,273,27,looks different from photo
+2026-W38,Jeans,254,86,size too small
+2026-W38,Kurtas,370,51,size too small
+2026-W38,Sneakers,466,72,size too small
+2026-W38,T-shirts,535,34,fabric quality
+2026-W38,Sarees,452,34,looks different from photo
+2026-W38,Dresses,544,97,fit not as expected
+2026-W38,Jackets,372,33,fabric quality
+2026-W38,Watches,513,12,damaged in transit
+2026-W38,Handbags,300,15,damaged in transit
+2026-W38,Sunglasses,273,15,looks different from photo
+2026-W39,Jeans,372,87,looks different from photo
+2026-W39,Kurtas,355,49,colour differs from photo
+2026-W39,Sneakers,589,101,size too small
+2026-W39,T-shirts,318,29,fit not as expected
+2026-W39,Sarees,434,52,colour differs from photo
+2026-W39,Dresses,551,160,damaged in transit
+2026-W39,Jackets,433,37,fit not as expected
+2026-W39,Watches,567,13,damaged in transit
+2026-W39,Handbags,204,8,damaged in transit
+2026-W39,Sunglasses,591,72,looks different from photo
+2026-W40,Jeans,272,63,size too small
+2026-W40,Kurtas,290,36,colour differs from photo
+2026-W40,Sneakers,272,56,size too small
+2026-W40,T-shirts,216,24,fabric quality
+2026-W40,Sarees,571,117,colour differs from photo
+2026-W40,Dresses,344,75,fit not as expected
+2026-W40,Jackets,569,80,size too large
+2026-W40,Watches,445,15,damaged in transit
+2026-W40,Handbags,306,30,damaged in transit
+2026-W40,Sunglasses,500,47,fabric quality
+2026-W41,Jeans,553,113,size too small
+2026-W41,Kurtas,243,21,colour differs from photo
+2026-W41,Sneakers,474,82,size too small
+2026-W41,T-shirts,212,31,fabric quality
+2026-W41,Sarees,410,42,colour differs from photo
+2026-W41,Dresses,426,88,fit not as expected
+2026-W41,Jackets,354,41,fit not as expected
+2026-W41,Watches,313,24,damaged in transit
+2026-W41,Handbags,454,38,damaged in transit
+2026-W41,Sunglasses,264,26,looks different from photo
+2026-W42,Jeans,371,78,size too small
+2026-W42,Kurtas,379,74,colour differs from photo
+2026-W42,Sneakers,516,106,size too small
+2026-W42,T-shirts,386,33,fabric quality
+2026-W42,Sarees,311,23,colour differs from photo
+2026-W42,Dresses,250,51,fit not as expected
+2026-W42,Jackets,353,50,fit not as expected
+2026-W42,Watches,599,26,damaged in transit
+2026-W42,Handbags,201,7,colour differs from photo
+2026-W42,Sunglasses,477,41,fit not as expected
+2026-W43,Jeans,523,126,size too small
+2026-W43,Kurtas,422,37,colour differs from photo
+2026-W43,Sneakers,343,87,size too small
+2026-W43,T-shirts,273,31,fabric quality
+2026-W43,Sarees,220,20,colour differs from photo
+2026-W43,Dresses,379,81,colour differs from photo
+2026-W43,Jackets,223,20,fit not as expected
+2026-W43,Watches,432,29,damaged in transit
+2026-W43,Handbags,485,18,damaged in transit
+2026-W43,Sunglasses,234,26,looks different from photo
+2026-W44,Jeans,620,139,size too small
+2026-W44,Kurtas,614,80,colour differs from photo
+2026-W44,Sneakers,598,90,size too small
+2026-W44,T-shirts,601,31,fabric quality
+2026-W44,Sarees,253,28,colour differs from photo
+2026-W44,Dresses,297,90,fit not as expected
+2026-W44,Jackets,312,35,size too large
+2026-W44,Watches,438,18,damaged in transit
+2026-W44,Handbags,528,27,damaged in transit
+2026-W44,Sunglasses,548,36,damaged in transit
+2026-W45,Jeans,522,130,size too small
+2026-W45,Kurtas,384,40,colour differs from photo
+2026-W45,Sneakers,362,75,size too small
+2026-W45,T-shirts,396,43,fabric quality
+2026-W45,Sarees,243,17,colour differs from photo
+2026-W45,Dresses,600,138,fit not as expected
+2026-W45,Jackets,535,66,fit not as expected
+2026-W45,Watches,294,32,damaged in transit
+2026-W45,Handbags,268,10,damaged in transit
+2026-W45,Sunglasses,452,52,looks different from photo
+2026-W46,Jeans,409,93,size too small
+2026-W46,Kurtas,196,25,colour differs from photo
+2026-W46,Sneakers,193,57,size too small
+2026-W46,T-shirts,301,22,fabric quality
+2026-W46,Sarees,487,45,colour differs from photo
+2026-W46,Dresses,533,90,fit not as expected
+2026-W46,Jackets,449,50,colour differs from photo
+2026-W46,Watches,535,45,size too large
+2026-W46,Handbags,561,33,damaged in transit
+2026-W46,Sunglasses,463,29,looks different from photo
+2026-W47,Jeans,308,68,size too small
+2026-W47,Kurtas,359,37,colour differs from photo
+2026-W47,Sneakers,197,35,size too small
+2026-W47,T-shirts,391,32,colour differs from photo
+2026-W47,Sarees,549,85,colour differs from photo
+2026-W47,Dresses,250,43,fit not as expected
+2026-W47,Jackets,208,28,fit not as expected
+2026-W47,Watches,422,35,damaged in transit
+2026-W47,Handbags,353,33,damaged in transit
+2026-W47,Sunglasses,516,43,looks different from photo
+2026-W48,Jeans,582,136,size too small
+2026-W48,Kurtas,198,30,fabric quality
+2026-W48,Sneakers,420,61,fit not as expected
+2026-W48,T-shirts,305,34,fabric quality
+2026-W48,Sarees,244,20,colour differs from photo
+2026-W48,Dresses,219,47,looks different from photo
+2026-W48,Jackets,582,119,colour differs from photo
+2026-W48,Watches,299,9,damaged in transit
+2026-W48,Handbags,348,25,damaged in transit
+2026-W48,Sunglasses,188,22,looks different from photo

@@ -1,0 +1,86 @@
+[
+ {
+  "week": "2026-W37",
+  "v1": "This week's returns data shows that customers have returned items due to size issues (size too small), color discrepancies (colour differs from photo), and fit problems (fit not as expected). The top reasons for returns include jeans, kurtas, sneakers, sarees, dresses, jackets, watches, handbags, and sunglasses. Additionally, some items were damaged during shipping (damaged in transit) or did not match the customer's expectations (looks different from photo).",
+  "v2": "- **Highest Return Rate:** Sarees (66%)\n- **Main Reason:** Size Too Small\n- **Suggested Action:** Offer size exchanges or refunds to customers who received items that did not fit properly.",
+  "v3": "```json\n{\n  \"category\": \"Jeans\",\n  \"return_rate_pct\": 22.7,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Review sizing and adjust inventory\"\n}\n```",
+  "v4": "```json\n{\n  \"category\": \"Jeans\",\n  \"return_rate_pct\": 22.7,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Improve sizing options and offer more flexible sizes to better meet customer needs.\"\n}\n```"
+ },
+ {
+  "week": "2026-W38",
+  "v1": "This week's returns data shows that the most common reason for returns is \"size too small\" (top reasons: 86% for Jeans, 51% for Kurtas, and 72% for Sneakers). Other significant issues include \"fabric quality\" (T-shirts: 34%, Sarees: 34%), \"looks different from photo\" (Sarees: 34%, Dresses: 97%), and \"damaged in transit\" (Watches: 12%, Handbags: 15%).",
+  "v2": "- **Highest Return Rate:** Sarees (97%)\n- **Main Reason:** Looks different from photo\n- **Suggested Action:** Improve product photography and ensure consistency across all products.",
+  "v3": "```json\n{\n  \"category\": \"Jeans\",\n  \"return_rate_pct\": 33.9,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Monitor stock levels and improve sizing options\"\n}\n```",
+  "v4": "```json\n{\n  \"category\": \"Jeans\",\n  \"return_rate_pct\": 33.9,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Improve sizing options and offer more flexible sizes to better meet customer needs.\"\n}\n```"
+ },
+ {
+  "week": "2026-W39",
+  "v1": "This week's returns data shows that customers have returned items due to various reasons such as appearance differences (Jeans and Sarees), color discrepancies (Kurtas and Dresses), sizing issues (Sneakers and Jackets), and damage during shipping (Handbags and Sunglasses). The top reason for returns was \"looks different from photo\" with 87 instances of Jeans returning because they didn't match the product description.",
+  "v2": "- **Highest Return Rate:** Sarees (160/434)\n- **Main Reason:** Colour differs from photo\n- **Suggested Action:** Review and correct product images to match actual appearance.",
+  "v3": "```json\n{\n  \"category\": \"Jeans\",\n  \"return_rate_pct\": 23.4,\n  \"main_reason\": \"Looks different from photo\",\n  \"action\": \"Improve product photography to match actual appearance.\"\n}\n```",
+  "v4": "```json\n{\n  \"category\": \"Dresses\",\n  \"return_rate_pct\": 29.0,\n  \"main_reason\": \"damaged in transit\",\n  \"action\": \"Review shipping and handling policies to ensure proper packaging and insurance coverage.\"\n}\n```"
+ },
+ {
+  "week": "2026-W40",
+  "v1": "This week's returns data shows that the most common reason for returns is size issues (size too small or too large). Jeans and Sneakers have the highest number of returns due to sizing problems. Other categories with significant return rates include colour discrepancies (Kurtas) and fit issues (Dresses). Damaged items were returned at high rates across various categories including Watches, Handbags, and Sunglasses.",
+  "v2": "- **Highest Return Rate:** Sarees (117/571 = 20.5%)\n- **Main Reason:** Colour differs from photo\n- **Suggested Action:** Implement stricter image verification and improve product descriptions to reduce discrepancies.",
+  "v3": "```json\n{\n  \"category\": \"Jeans\",\n  \"return_rate_pct\": 23.2,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Review sizing and improve customer service\"\n}\n```",
+  "v4": "```json\n{\n  \"category\": \"Jeans\",\n  \"return_rate_pct\": 23.2,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Improve sizing options and offer more flexible sizes to better meet customer needs.\"\n}\n```"
+ },
+ {
+  "week": "2026-W41",
+  "v1": "This week's returns data shows that customers returned items due to size issues (size too small), color discrepancies (colour differs from photo), fabric quality concerns (fabric quality), and fit problems (fit not as expected). The top reasons for returns were jeans, kurtas, sneakers, sarees, dresses, jackets, watches, handbags, and sunglasses.",
+  "v2": "- **Highest Return Rate:** Dresses (88%)\n- **Main Reason:** Fit Not As Expected\n- **Suggested Action:** Conduct customer surveys to understand specific issues and improve sizing or fit options.",
+  "v3": "```json\n{\n  \"category\": \"Sarees\",\n  \"return_rate_pct\": 10.2,\n  \"main_reason\": \"colour differs from photo\",\n  \"action\": \"Notify customer and offer exchange or refund\"\n}\n```",
+  "v4": "```json\n{\n  \"category\": \"Dresses\",\n  \"return_rate_pct\": 20.7,\n  \"main_reason\": \"fit not as expected\",\n  \"action\": \"Review sizing guidelines and improve customer communication to address expectations.\"\n}\n```"
+ },
+ {
+  "week": "2026-W42",
+  "v1": "This week's returns data shows that the most common reason for returns is size issues (size too small), followed closely by colour differences from photos and fit not being as expected. The top reasons for returns include:\n- Jeans: 78 returns due to size too small\n- Kurtas: 74 returns due to colour differing from photo\n- Sneakers: 106 returns due to size too small\n- Sarees: 23 returns due to colour differing from photo\n- Dresses: 51 returns due to fit not as expected\n- Jackets: 50 returns due to fit not as expected\n- Watches: 26 returns due to damaged in transit\n- Handbags: 7 returns due to colour differing from photo\n- Sunglasses: 41 returns due to fit not as expected",
+  "v2": "- **Highest Return Rate:** Sarees (51/311 = 16.4%)\n- **Main Reason:** Colour differs from photo\n- **Suggested Action:** Implement stricter image verification and improve product descriptions to reduce discrepancies.",
+  "v3": "```json\n{\n  \"category\": \"Jeans\",\n  \"return_rate_pct\": 21.0,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Monitor stock levels and adjust sizing options.\"\n}\n```",
+  "v4": "```json\n{\n  \"category\": \"Jeans\",\n  \"return_rate_pct\": 21.0,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Improve sizing options and offer more flexible sizes to better meet customer needs.\"\n}\n```"
+ },
+ {
+  "week": "2026-W43",
+  "v1": "This week's returns data shows that customers returned items due to size issues (size too small), color discrepancies (colour differs from photo), and fit problems (fit not as expected). The top reasons for returns were jeans (size too small) with 126 returns, kurtas (colour differs from photo) with 37 returns, sneakers (size too small) with 87 returns, t-shirts (fabric quality) with 31 returns, sarees (colour differs from photo) with 20 returns, dresses (colour differs from photo) with 81 returns, jackets (fit not as expected) with 20 returns, watches (damaged in transit) with 29 returns, handbags (damaged in transit) with 18 returns, and sunglasses (looks different from photo) with 26 returns.",
+  "v2": "- **Highest Return Rate:** Sarees (81%)\n- **Main Reason:** Colour differs from photo\n- **Suggested Action:** Implement stricter image verification and improve product descriptions to reduce discrepancies.",
+  "v3": "```json\n{\n  \"category\": \"Jeans\",\n  \"return_rate_pct\": 24.1,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Monitor stock levels and improve sizing options\"\n}\n```",
+  "v4": "```json\n{\n  \"category\": \"Sneakers\",\n  \"return_rate_pct\": 25.4,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Improve sizing options and communication to customers about available sizes.\"\n}\n```"
+ },
+ {
+  "week": "2026-W44",
+  "v1": "This week's returns data shows that the most common reason for returns is size issues (size too small or too large). Jeans and Sneakers had the highest number of returns due to sizing problems. Other categories with significant return rates include Sarees (due to color differences), Dresses (fit not as expected), and Handbags (damaged in transit).",
+  "v2": "- **Highest Return Rate:** Sarees (90%)\n- **Main Reason:** Colour differs from photo\n- **Suggested Action:** Implement stricter image verification and improve product descriptions to reduce discrepancies.",
+  "v3": "```json\n{\n  \"category\": \"Jeans\",\n  \"return_rate_pct\": 22.4,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Improve sizing options or offer size guides\"\n}\n```",
+  "v4": "```json\n{\n  \"category\": \"Dresses\",\n  \"return_rate_pct\": 30.3,\n  \"main_reason\": \"fit not as expected\",\n  \"action\": \"Review and adjust sizing guidelines to better accommodate customer preferences.\"\n}\n```"
+ },
+ {
+  "week": "2026-W45",
+  "v1": "This week's returns data shows that customers returned items due to size issues (size too small), color discrepancies (colour differs from photo), fabric quality concerns (fabric quality), and fit problems (fit not as expected). The top reasons for returns were jeans, kurtas, sneakers, sarees, dresses, jackets, watches, handbags, and sunglasses.",
+  "v2": "- **Highest Return Rate:** Dresses (138/600 = 23%)\n- **Main Reason:** Fit not as expected\n- **Suggested Action:** Conduct size and fit adjustments to improve customer satisfaction.",
+  "v3": "```json\n{\n  \"category\": \"Jeans\",\n  \"return_rate_pct\": 24.9,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Monitor stock levels and improve sizing options\"\n}\n```",
+  "v4": "```json\n{\n  \"category\": \"Jeans\",\n  \"return_rate_pct\": 24.9,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Improve sizing options and offer more flexible sizes to better meet customer needs.\"\n}\n```"
+ },
+ {
+  "week": "2026-W46",
+  "v1": "This week's returns data shows that customers returned items due to size issues (size too small or too large), color discrepancies, and fit problems. Jeans had the highest number of returns at 93 for size too small, followed closely by Sarees with 45 returns for color differences from photos. Sneakers also saw significant returns at 57 for size too small. T-shirts were second with 22 returns for fabric quality concerns. Dresses ranked third with 90 returns for fit not being as expected. Jackets had the lowest return rate at 50 for color differences from photos, while Handbags had only 33 returns for damage during shipping. Sunglasses had the fewest returns at 29 for looking different from the original product.",
+  "v2": "- **Highest Return Rate:** Sarees (90%)\n- **Main Reason:** Colour differs from photo\n- **Suggested Action:** Implement stricter image verification and improve product descriptions to reduce discrepancies.",
+  "v3": "```json\n{\n  \"category\": \"Jeans\",\n  \"return_rate_pct\": 22.7,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Monitor stock levels and adjust sizing options\"\n}\n```",
+  "v4": "```json\n{\n  \"category\": \"Sneakers\",\n  \"return_rate_pct\": 29.5,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Improve sizing options and provide clear instructions on how to measure correctly.\"\n}\n```"
+ },
+ {
+  "week": "2026-W47",
+  "v1": "This week's returns data shows that customers returned items due to size issues (size too small), color discrepancies (colour differs from photo), and fit problems (fit not as expected). The top reasons for returns were jeans (68%), kurtas (37%), sneakers (35%), sarees (85%), dresses (43%), jackets (28%), watches (35%), handbags (33%), and sunglasses (43%).",
+  "v2": "- **Highest Return Rate:** Sarees (85%)\n- **Main Reason:** Colour differs from photo\n- **Suggested Action:** Implement clearer product images and ensure accurate descriptions to prevent future discrepancies.",
+  "v3": "```json\n{\n  \"category\": \"Dresses\",\n  \"return_rate_pct\": 17.2,\n  \"main_reason\": \"fit not as expected\",\n  \"action\": \"Improve sizing options and customer feedback mechanisms\"\n}\n```",
+  "v4": "```json\n{\n  \"category\": \"Jeans\",\n  \"return_rate_pct\": 22.1,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Improve sizing options and offer more flexible sizes to better meet customer needs.\"\n}\n```"
+ },
+ {
+  "week": "2026-W48",
+  "v1": "This week's returns data shows that customers returned items due to various reasons such as size issues (jeans), fabric quality concerns (kurtas and t-shirts), fit problems (sneakers), color discrepancies (sarees, dresses, jackets, watches, handbags, sunglasses), and damage during shipping (watches, handbags). The top reason for returns was size issues with jeans, followed closely by fabric quality concerns with kurtas and t-shirts. Fit problems were the third most common issue with sneakers, while color discrepancies were the most frequent reason for returns among sarees, dresses, jackets, watches, handbags, and sunglasses. Damage during shipping was also a significant factor, particularly affecting watches and handbags.",
+  "v2": "- **Highest Return Rate:** Jeans (23%)\n- **Main Reason:** Size Too Small\n- **Suggested Action:** Offer size exchanges or refunds to customers who received items that did not fit properly.",
+  "v3": "```json\n{\n  \"category\": \"Jeans\",\n  \"return_rate_pct\": 23.4,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Review sizing options and improve customer service\"\n}\n```",
+  "v4": "```json\n{\n  \"category\": \"Jeans\",\n  \"return_rate_pct\": 23.4,\n  \"main_reason\": \"size too small\",\n  \"action\": \"Improve sizing options and offer more flexible sizes to better meet customer needs.\"\n}\n```"
+ }
+]
