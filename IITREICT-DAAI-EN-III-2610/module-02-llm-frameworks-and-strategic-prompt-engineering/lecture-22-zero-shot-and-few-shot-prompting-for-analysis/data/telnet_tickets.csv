@@ -1,0 +1,121 @@
+ticket_id,message,label
+TK5001,I lost my SIM card and need a replacement.,SIM
+TK5002,No signal at all inside my house since yesterday.,NET
+TK5003,My SIM shows 'no service' after I changed phones.,SIM
+TK5004,Calls keep dropping after a few seconds.,NET
+TK5005,I was charged twice on my postpaid bill this month.,BILL
+TK5006,How do I convert my SIM to an eSIM?,SIM
+TK5007,My bill shows Rs 349 extra for a service I never used.,BILL
+TK5008,My KYC is pending and outgoing calls are blocked.,SIM
+TK5009,Why is my postpaid bill higher than my plan price?,BILL
+TK5010,I want to port my number to another network.,SIM
+TK5011,I recharged with Rs 666 but the plan is not active yet.,RECH
+TK5012,Please send me last month's bill on email.,BILL
+TK5013,My data stopped working right after I recharged with 479.,RECH
+TK5014,Internet is very slow in the evening near Kothrud.,NET
+TK5015,I paid my bill on Monday but the app still shows it as due.,BILL
+TK5016,Money was deducted for the 239 recharge but no plan was added.,RECH
+TK5017,The new SIM I bought is still not activated after 2 days.,SIM
+TK5018,"4G is not working in Whitefield, only 2G shows.",NET
+TK5019,I cannot hear the other person clearly on calls.,NET
+TK5020,There is a late fee on my bill even though I paid on time.,BILL
+TK5021,Network goes off every time I enter my office building.,NET
+TK5022,Which recharge plan gives the most data under Rs 199?,RECH
+TK5023,"My 719 plan validity ended early, I recharged only 10 days ago.",RECH
+TK5024,Recharge failed but my bank account was debited Rs 479.,RECH
+TK5025,My SIM is blocked after entering the wrong PUK.,SIM
+TK5026,I want a refund for the international roaming charge on my bill.,BILL
+TK5027,My autopay deducted the bill amount two times.,BILL
+TK5028,Calls are not going through after my 479 recharge.,RECH
+TK5029,"I recharged the wrong number by mistake, please help.",RECH
+TK5030,I recharged with Rs 299 but the plan is not active yet.,RECH
+TK5031,My data stopped working right after I recharged with 349.,RECH
+TK5032,WiFi calling does not connect on my phone.,NET
+TK5033,Money was deducted for the 199 recharge but no plan was added.,RECH
+TK5034,Mobile data keeps switching off and on in Gachibowli.,NET
+TK5035,Please update the address linked to my SIM.,SIM
+TK5036,I lost my SIM card and need a replacement.,SIM
+TK5037,Which recharge plan gives the most data under Rs 349?,RECH
+TK5038,No signal at all inside my house since yesterday.,NET
+TK5039,My SIM shows 'no service' after I changed phones.,SIM
+TK5040,"My 719 plan validity ended early, I recharged only 10 days ago.",RECH
+TK5041,I was charged twice on my postpaid bill this month.,BILL
+TK5042,Calls keep dropping after a few seconds.,NET
+TK5043,How do I convert my SIM to an eSIM?,SIM
+TK5044,My bill shows Rs 239 extra for a service I never used.,BILL
+TK5045,My KYC is pending and outgoing calls are blocked.,SIM
+TK5046,I want to port my number to another network.,SIM
+TK5047,The new SIM I bought is still not activated after 2 days.,SIM
+TK5048,Why is my postpaid bill higher than my plan price?,BILL
+TK5049,Please send me last month's bill on email.,BILL
+TK5050,I paid my bill on the 15th but the app still shows it as due.,BILL
+TK5051,There is a late fee on my bill even though I paid on time.,BILL
+TK5052,Recharge failed but my bank account was debited Rs 299.,RECH
+TK5053,My SIM is blocked after entering the wrong PUK.,SIM
+TK5054,Internet is very slow in the evening near Andheri.,NET
+TK5055,I want a refund for the international roaming charge on my bill.,BILL
+TK5056,My autopay deducted the bill amount two times.,BILL
+TK5057,Please update the address linked to my SIM.,SIM
+TK5058,I was charged twice on my postpaid bill this month.,BILL
+TK5059,My bill shows Rs 479 extra for a service I never used.,BILL
+TK5060,I lost my SIM card and need a replacement.,SIM
+TK5061,"4G is not working in Salt Lake, only 2G shows.",NET
+TK5062,My SIM shows 'no service' after I changed phones.,SIM
+TK5063,Why is my postpaid bill higher than my plan price?,BILL
+TK5064,Calls are not going through after my 299 recharge.,RECH
+TK5065,I cannot hear the other person clearly on calls.,NET
+TK5066,How do I convert my SIM to an eSIM?,SIM
+TK5067,Network goes off every time I enter my office building.,NET
+TK5068,My KYC is pending and outgoing calls are blocked.,SIM
+TK5069,Please send me last month's bill on email.,BILL
+TK5070,I want to port my number to another network.,SIM
+TK5071,"I recharged the wrong number by mistake, please help.",RECH
+TK5072,WiFi calling does not connect on my phone.,NET
+TK5073,The new SIM I bought is still not activated after 2 days.,SIM
+TK5074,I paid my bill on Friday but the app still shows it as due.,BILL
+TK5075,My SIM is blocked after entering the wrong PUK.,SIM
+TK5076,There is a late fee on my bill even though I paid on time.,BILL
+TK5077,Mobile data keeps switching off and on in Anna Nagar.,NET
+TK5078,No signal at all inside my house since yesterday.,NET
+TK5079,Please update the address linked to my SIM.,SIM
+TK5080,I recharged with Rs 479 but the plan is not active yet.,RECH
+TK5081,I want a refund for the international roaming charge on my bill.,BILL
+TK5082,My autopay deducted the bill amount two times.,BILL
+TK5083,Calls keep dropping after a few seconds.,NET
+TK5084,Internet is very slow in the evening near Anna Nagar.,NET
+TK5085,My data stopped working right after I recharged with 299.,RECH
+TK5086,"4G is not working in Anna Nagar, only 2G shows.",NET
+TK5087,I lost my SIM card and need a replacement.,SIM
+TK5088,Money was deducted for the 199 recharge but no plan was added.,RECH
+TK5089,I cannot hear the other person clearly on calls.,NET
+TK5090,I was charged twice on my postpaid bill this month.,BILL
+TK5091,Which recharge plan gives the most data under Rs 239?,RECH
+TK5092,"My 199 plan validity ended early, I recharged only 10 days ago.",RECH
+TK5093,Recharge failed but my bank account was debited Rs 239.,RECH
+TK5094,My bill shows Rs 719 extra for a service I never used.,BILL
+TK5095,Why is my postpaid bill higher than my plan price?,BILL
+TK5096,Network goes off every time I enter my office building.,NET
+TK5097,WiFi calling does not connect on my phone.,NET
+TK5098,My SIM shows 'no service' after I changed phones.,SIM
+TK5099,How do I convert my SIM to an eSIM?,SIM
+TK5100,My KYC is pending and outgoing calls are blocked.,SIM
+TK5101,Mobile data keeps switching off and on in Andheri.,NET
+TK5102,Calls are not going through after my 349 recharge.,RECH
+TK5103,No signal at all inside my house since yesterday.,NET
+TK5104,Please send me last month's bill on email.,BILL
+TK5105,Calls keep dropping after a few seconds.,NET
+TK5106,"I recharged the wrong number by mistake, please help.",RECH
+TK5107,I paid my bill on the 3rd but the app still shows it as due.,BILL
+TK5108,Internet is very slow in the evening near Whitefield.,NET
+TK5109,There is a late fee on my bill even though I paid on time.,BILL
+TK5110,I recharged with Rs 719 but the plan is not active yet.,RECH
+TK5111,I want to port my number to another network.,SIM
+TK5112,"4G is not working in Gachibowli, only 2G shows.",NET
+TK5113,I cannot hear the other person clearly on calls.,NET
+TK5114,My data stopped working right after I recharged with 666.,RECH
+TK5115,Network goes off every time I enter my office building.,NET
+TK5116,Money was deducted for the 349 recharge but no plan was added.,RECH
+TK5117,Which recharge plan gives the most data under Rs 666?,RECH
+TK5118,"My 666 plan validity ended early, I recharged only 10 days ago.",RECH
+TK5119,The new SIM I bought is still not activated after 2 days.,SIM
+TK5120,Recharge failed but my bank account was debited Rs 349.,RECH
