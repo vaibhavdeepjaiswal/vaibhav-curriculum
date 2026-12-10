@@ -1,0 +1,157 @@
+booking_id,city,service,slot,price,arrival_delay_min,rating
+5095,Pune,Home Cleaning,Morning,1299,4,4
+5021,bengaluru,AC Repair,Afternoon,Rs 1099,6,5
+5126,Bombay,AC Repair,Morning,Rs 899,9,4
+5004,Delhi,Plumbing,Afternoon,599,13,3
+5072,Delhi,Plumbing,Morning,599,4,5
+5088,delhi,AC Repair,Afternoon,999,4,4
+5086,Bombay,AC Repair,Evening,1099,35,
+5011,Pune,Home Cleaning,Afternoon,1299,10,4
+5099, Pune,Home Cleaning,Evening,1399,27,
+5130,Bombay,Plumbing,Morning,499,7,5
+5002,Mumbai,Plumbing,Morning,399,0,5
+5036,delhi,Plumbing,Morning,599,13,4
+5068,delhi,Plumbing,Afternoon,499,17,4
+5014,Bombay,Home Cleaning,Afternoon,1299,6,5
+5066,Mumbai,Plumbing,Afternoon,Rs 399,0,5
+5020,Delhi,Salon at Home,Morning,749,0,5
+5129,BLR ,Plumbing,Evening,399,45,2
+5142,Bombay,Salon at Home,Morning,749,2,5
+5051, Pune,AC Repair,Evening,899,25,3
+5013,Bengaluru,AC Repair,Morning,999,18,3
+5069,Bangalore,Home Cleaning,Morning,1399,0,5
+5094,Bombay,Salon at Home,Morning,749,0,5
+5003,Pune,AC Repair,Morning,899,17,4
+5127, Pune,Plumbing,Evening,599,22,3
+5080,DELHI,Salon at Home,Afternoon,949,12,4
+5121,bengaluru,Salon at Home,Morning,749,2,5
+5085,BLR ,Plumbing,Afternoon,399,5,4
+5082,Mumbai,Home Cleaning,Morning,1299,1,4
+5110,Bombay,Salon at Home,Evening,749,32,
+5096,Delhi,Plumbing,Morning,599,17,3
+5063, Pune,Home Cleaning,Evening,1399,29,4
+5139,Pune,AC Repair,Evening,1099,38,2
+5112,delhi,Plumbing,Morning,499,7,5
+5146,mumbai ,Home Cleaning,Morning,"₹1,299",1,5
+5070,Bombay,Salon at Home,Afternoon,949,8,4
+5144,Delhi,Home Cleaning,Morning,1399,0,
+5052,Delhi,Salon at Home,Evening,749,28,4
+5056,Delhi,Home Cleaning,Morning,1299,4,5
+5079,Pune,Plumbing,Evening,Rs 599,8,5
+5018,Mumbai,Salon at Home,Afternoon,849,10,4
+5001,Bengaluru,AC Repair,Afternoon,₹899,7,5
+5023,pune,Salon at Home,Evening,749,22,3
+5077,Bengaluru,AC Repair,Afternoon,999,5,5
+5101,bengaluru,Plumbing,Morning,599,0,5
+5143,Pune,Plumbing,Evening,₹399,20,3
+5147,Pune,Salon at Home,Morning,Rs 949,10,4
+5019,Pune,AC Repair,Evening,1099,37,
+5041,bengaluru,Home Cleaning,Morning,Rs 1299,15,4
+5007, Pune,Home Cleaning,Morning,1399,7,4
+5148,Delhi,AC Repair,Afternoon,899,7,5
+5110,Bombay,Salon at Home,Evening,749,32,
+5062,Mumbai,Plumbing,Morning,₹399,2,4
+5046,Mumbai,Plumbing,Morning,499,9,4
+5102,Bombay,Plumbing,Morning,Rs 399,9,5
+5081,Bangalore,Home Cleaning,Morning,1299,0,4
+5123,Pune,Home Cleaning,Evening,1299,21,4
+5145,Bengaluru,Salon at Home,Afternoon,749,4,4
+5042,Bombay,Plumbing,Afternoon,Rs 599,9,4
+5034,mumbai ,Plumbing,Morning,499,3,5
+5024,DELHI,AC Repair,Morning,1099,4,5
+5137,BLR ,Salon at Home,Afternoon,949,8,4
+5055,Pune,Plumbing,Morning,599,1,4
+5124,Delhi,AC Repair,Morning,899,5,4
+5043,Pune,AC Repair,Afternoon,899,0,5
+5037,Bengaluru,Salon at Home,Morning,749,2,4
+5114,mumbai ,Home Cleaning,Evening,1499,18,4
+5090,Mumbai,Home Cleaning,Morning,1399,0,5
+5059,Pune,Salon at Home,Evening,749,27,
+5097,Bengaluru,AC Repair,Afternoon,899,9,4
+5097,Bengaluru,AC Repair,Afternoon,899,9,4
+5015, Pune,AC Repair,Afternoon,899,0,5
+5100,Delhi,Plumbing,Morning,399,3,4
+5014,Bombay,Home Cleaning,Afternoon,1299,6,5
+5049,Bangalore,Plumbing,Morning,399,4,4
+5128,delhi,Plumbing,Morning,599,0,5
+5016,Delhi,Plumbing,Afternoon,₹399,0,5
+5032,DELHI,Plumbing,Morning,399,0,5
+5057,Bangalore,Home Cleaning,Afternoon,"₹1,499",11,4
+5136,Delhi,Salon at Home,Afternoon,949,11,4
+5107,pune,Salon at Home,Morning,949,15,3
+5050,Mumbai,Plumbing,Evening,499,34,2
+5116,Delhi,Plumbing,Evening,599,35,3
+5076,DELHI,Home Cleaning,Afternoon,1399,3,5
+5133,Bengaluru,Home Cleaning,Afternoon,1499,3,5
+5010,Bombay,Plumbing,Morning,₹399,0,5
+5030,mumbai ,Plumbing,Evening,Rs 399,30,
+5048,delhi,Home Cleaning,Morning,1299,21,3
+5104,DELHI,AC Repair,Morning,999,8,4
+5109,Bengaluru,Plumbing,Morning,Rs 399,0,5
+5064,Delhi,AC Repair,Morning,999,0,5
+5022,mumbai ,Home Cleaning,Morning,1499,3,5
+5009,bengaluru,AC Repair,Afternoon,₹899,11,4
+5087,Pune,Plumbing,Afternoon,399,20,2
+5118,mumbai ,AC Repair,Morning,999,0,5
+5038,Bombay,Plumbing,Morning,499,10,4
+5035, Pune,Salon at Home,Afternoon,849,4,5
+5138,Mumbai,Plumbing,Afternoon,499,5,5
+5084,delhi,Salon at Home,Morning,949,0,5
+5125,Bengaluru,Salon at Home,Afternoon,749,0,5
+5071,pune,Salon at Home,Evening,749,24,3
+5134,Mumbai,Home Cleaning,Evening,Rs 1399,16,4
+5089,bengaluru,Salon at Home,Evening,Rs 949,25,4
+5025,BLR ,AC Repair,Morning,1099,0,5
+5111, Pune,AC Repair,Evening,1099,33,3
+5012,DELHI,Plumbing,Morning,Rs 599,16,4
+5120,DELHI,Plumbing,Morning,Rs 399,0,5
+5001,Bengaluru,AC Repair,Afternoon,₹899,7,5
+5041,bengaluru,Home Cleaning,Morning,Rs 1299,15,4
+5045,Bengaluru,Plumbing,Morning,399,0,5
+5136,Delhi,Salon at Home,Afternoon,949,11,4
+5103,Pune,Home Cleaning,Afternoon,"₹1,299",5,4
+5029,BLR ,Home Cleaning,Morning,1499,9,5
+5073,bengaluru,Salon at Home,Morning,749,5,4
+5131,Pune,AC Repair,Morning,₹899,10,4
+5119,Pune,Home Cleaning,Evening,1399,28,
+5027, Pune,Salon at Home,Morning,849,0,5
+5113,bengaluru,Home Cleaning,Morning,1299,6,5
+5039, Pune,AC Repair,Evening,1099,24,3
+5005,Bengaluru,Home Cleaning,Afternoon,1299,17,4
+5074,Bombay,AC Repair,Evening,899,30,
+5058,mumbai ,Plumbing,Afternoon,399,0,5
+5135, Pune,Plumbing,Afternoon,399,19,4
+5033,BLR ,AC Repair,Afternoon,1099,0,5
+5140,Delhi,Home Cleaning,Evening,1299,19,3
+5067,Pune,Salon at Home,Morning,749,4,5
+5093,BLR ,Home Cleaning,Afternoon,1399,11,4
+5031,Pune,Plumbing,Morning,399,7,4
+5078,mumbai ,Home Cleaning,Afternoon,1499,4,5
+5132,Delhi,AC Repair,Evening,899,27,4
+5117,Bengaluru,Plumbing,Evening,399,26,3
+5075,pune,AC Repair,Evening,1099,25,4
+5061,Bengaluru,Plumbing,Afternoon,399,0,5
+5149,Delhi,AC Repair,Afternoon,899,23,3
+5044,DELHI,Home Cleaning,Morning,1499,1,4
+5092,Delhi,Home Cleaning,Morning,Rs 1299,0,5
+5122,Mumbai,Salon at Home,Morning,949,20,3
+5105,Bangalore,Salon at Home,Morning,849,2,5
+5040,Delhi,Home Cleaning,Evening,1399,26,
+5065,Bangalore,Salon at Home,Afternoon,949,2,5
+5054,Mumbai,Home Cleaning,Afternoon,"₹1,399",9,5
+5060,Delhi,Plumbing,Afternoon,499,16,3
+5091,Pune,AC Repair,Evening,₹999,17,3
+5083,Pune,AC Repair,Morning,899,9,5
+5006,Mumbai,Plumbing,Afternoon,399,15,4
+5028,delhi,Salon at Home,Evening,749,30,3
+5026,Bombay,AC Repair,Morning,899,0,5
+5150,Pune,Salon at Home,Afternoon,949,8,4
+5115,pune,Plumbing,Morning,Rs 399,0,5
+5098,Mumbai,AC Repair,Afternoon,899,11,4
+5141,Bangalore,Salon at Home,Evening,849,36,
+5106,Mumbai,Salon at Home,Morning,749,0,4
+5047,pune,Plumbing,Evening,Rs 599,45,2
+5108,Delhi,Plumbing,Evening,399,37,2
+5017,Bengaluru,Plumbing,Evening,499,28,3
+5053,Bengaluru,Home Cleaning,Morning,1299,0,5
+5008,DELHI,Salon at Home,Evening,749,17,4
