@@ -1,0 +1,121 @@
+claim_id,customer_name,phone,email,policy_type,amount,status,missing_document
+CL7001,Gopal Iyer,9513982445,neha11@mail.example,travel,57000,pending documents,boarding pass
+CL7002,Imran Nair,9388938520,meena27@mail.example,travel,320000,rejected,
+CL7003,Lata Reddy,9539006010,gopal81@mail.example,health,355500,pending documents,pharmacy bills
+CL7004,Kavya Reddy,9739704357,vikram24@mail.example,travel,95500,under review,
+CL7005,Suresh Sharma,9654876113,anjali63@mail.example,health,174000,approved,
+CL7006,Imran Reddy,9628101703,ritu56@mail.example,travel,168500,under review,
+CL7007,Arjun Reddy,9666773893,neha59@mail.example,motor,48500,approved,
+CL7008,Ritu Nair,9688600162,vikram18@mail.example,motor,365500,approved,
+CL7009,Suresh Singh,9807455616,lata26@mail.example,travel,25000,approved,
+CL7010,Anjali Das,9037640450,lata28@mail.example,health,134500,approved,
+CL7011,Suresh Reddy,9277931121,farhan58@mail.example,health,323500,pending documents,discharge summary
+CL7012,Neha Singh,9236406605,farhan46@mail.example,health,299500,under review,
+CL7013,Ritu Singh,9163643512,meena34@mail.example,health,303500,under review,
+CL7014,Gopal Das,9482915757,suresh56@mail.example,health,370000,under review,
+CL7015,Vikram Nair,9116652615,arjun32@mail.example,motor,150000,approved,
+CL7016,Lata Nair,9701532926,neha39@mail.example,travel,39000,approved,
+CL7017,Ritu Khan,9654270146,meena53@mail.example,motor,52500,pending documents,FIR copy
+CL7018,Suresh Khan,9801443934,lata60@mail.example,travel,167500,pending documents,boarding pass
+CL7019,Imran Nair,9670144852,imran46@mail.example,health,106500,under review,
+CL7020,Arjun Das,9518140545,vikram95@mail.example,travel,360000,approved,
+CL7021,Kavya Khan,9108836198,arjun46@mail.example,health,253500,approved,
+CL7022,Imran Iyer,9196790755,anjali68@mail.example,motor,73000,pending documents,repair estimate
+CL7023,Kavya Patil,9793404915,lata51@mail.example,health,311000,approved,
+CL7024,Ritu Sharma,9113470425,neha54@mail.example,health,217000,under review,
+CL7025,Vikram Das,9500064290,anjali42@mail.example,motor,290000,pending documents,repair estimate
+CL7026,Suresh Khan,9722641436,imran96@mail.example,motor,145000,approved,
+CL7027,Suresh Reddy,9728998232,suresh89@mail.example,motor,12000,pending documents,FIR copy
+CL7028,Neha Das,9082894146,arjun36@mail.example,travel,37500,rejected,
+CL7029,Lata Joshi,9429889006,vikram18@mail.example,health,322500,pending documents,pharmacy bills
+CL7030,Vikram Bose,9580528251,lata98@mail.example,motor,351500,pending documents,repair estimate
+CL7031,Neha Singh,9017500257,farhan89@mail.example,travel,285500,approved,
+CL7032,Lata Joshi,9024573709,farhan94@mail.example,motor,311500,approved,
+CL7033,Neha Das,9291415561,arjun48@mail.example,health,129000,rejected,
+CL7034,Lata Singh,9817086183,imran83@mail.example,motor,275000,approved,
+CL7035,Anjali Reddy,9212973969,kavya19@mail.example,travel,151000,approved,
+CL7036,Imran Khan,9251948358,kavya37@mail.example,travel,325000,pending documents,boarding pass
+CL7037,Kavya Das,9904405548,suresh44@mail.example,motor,347000,pending documents,repair estimate
+CL7038,Gopal Reddy,9996869845,imran31@mail.example,health,104000,pending documents,discharge summary
+CL7039,Neha Khan,9810988948,gopal92@mail.example,health,123500,under review,
+CL7040,Ritu Joshi,9522407913,meena11@mail.example,health,280000,pending documents,discharge summary
+CL7041,Vikram Reddy,9785233271,meena33@mail.example,travel,237500,under review,
+CL7042,Suresh Bose,9756642320,meena78@mail.example,motor,235500,pending documents,FIR copy
+CL7043,Ritu Das,9600498143,meena85@mail.example,motor,291500,pending documents,FIR copy
+CL7044,Imran Nair,9179427376,farhan23@mail.example,health,279000,rejected,
+CL7045,Ritu Patil,9623236652,lata75@mail.example,travel,57000,pending documents,boarding pass
+CL7046,Kavya Singh,9447703458,kavya58@mail.example,motor,52500,approved,
+CL7047,Anjali Joshi,9121450572,ritu26@mail.example,travel,188000,pending documents,boarding pass
+CL7048,Suresh Nair,9063719380,imran76@mail.example,motor,121500,pending documents,FIR copy
+CL7049,Meena Singh,9989660887,anjali67@mail.example,travel,63000,under review,
+CL7050,Kavya Sharma,9876268085,kavya51@mail.example,health,100500,pending documents,pharmacy bills
+CL7051,Lata Nair,9620744051,suresh45@mail.example,travel,76000,rejected,
+CL7052,Suresh Nair,9036769440,meena11@mail.example,travel,274500,approved,
+CL7053,Ritu Singh,9239054217,imran27@mail.example,motor,276000,pending documents,FIR copy
+CL7054,Ritu Das,9264685140,imran83@mail.example,travel,87500,rejected,
+CL7055,Gopal Singh,9576655651,gopal21@mail.example,travel,364500,approved,
+CL7056,Vikram Bose,9773180480,suresh28@mail.example,travel,305000,under review,
+CL7057,Neha Iyer,9992357109,neha46@mail.example,travel,131500,pending documents,hospital bill
+CL7058,Imran Singh,9658710418,vikram85@mail.example,health,77500,under review,
+CL7059,Vikram Nair,9719101908,ritu66@mail.example,health,156500,pending documents,discharge summary
+CL7060,Lata Khan,9935087666,arjun36@mail.example,motor,364000,approved,
+CL7061,Suresh Das,9914463534,suresh88@mail.example,health,310500,approved,
+CL7062,Farhan Khan,9322635979,arjun26@mail.example,health,65500,approved,
+CL7063,Anjali Singh,9910878118,lata37@mail.example,travel,95000,under review,
+CL7064,Kavya Nair,9810812981,meena56@mail.example,travel,131500,rejected,
+CL7065,Kavya Sharma,9847193137,farhan24@mail.example,motor,165500,approved,
+CL7066,Ritu Das,9655178175,vikram50@mail.example,travel,83000,under review,
+CL7067,Anjali Sharma,9493993810,anjali76@mail.example,motor,89000,pending documents,FIR copy
+CL7068,Arjun Sharma,9409423532,imran80@mail.example,travel,211500,pending documents,hospital bill
+CL7069,Arjun Reddy,9492635261,kavya31@mail.example,health,276500,approved,
+CL7070,Arjun Das,9023926190,meena62@mail.example,motor,21500,pending documents,FIR copy
+CL7071,Imran Patil,9114080569,kavya14@mail.example,travel,302000,approved,
+CL7072,Arjun Singh,9590040081,lata51@mail.example,motor,326000,pending documents,repair estimate
+CL7073,Suresh Joshi,9894662848,kavya96@mail.example,travel,138500,rejected,
+CL7074,Kavya Reddy,9227430396,ritu64@mail.example,health,344500,pending documents,pharmacy bills
+CL7075,Anjali Das,9588763656,farhan38@mail.example,travel,182500,under review,
+CL7076,Kavya Singh,9222193910,vikram65@mail.example,motor,376000,pending documents,repair estimate
+CL7077,Farhan Patil,9544739977,anjali46@mail.example,health,216000,under review,
+CL7078,Meena Bose,9239128526,farhan95@mail.example,travel,201500,rejected,
+CL7079,Kavya Singh,9326949642,suresh28@mail.example,health,8000,under review,
+CL7080,Neha Nair,9513856246,neha21@mail.example,health,365000,under review,
+CL7081,Imran Nair,9206065159,neha51@mail.example,travel,220000,approved,
+CL7082,Kavya Joshi,9895682677,ritu58@mail.example,health,255000,approved,
+CL7083,Vikram Bose,9393052094,ritu25@mail.example,travel,273500,pending documents,boarding pass
+CL7084,Kavya Das,9180549781,neha77@mail.example,travel,192000,pending documents,boarding pass
+CL7085,Meena Nair,9664370729,anjali47@mail.example,health,93500,approved,
+CL7086,Anjali Patil,9884226608,anjali79@mail.example,motor,234000,under review,
+CL7087,Kavya Nair,9253382673,farhan23@mail.example,health,179000,approved,
+CL7088,Imran Khan,9791676565,lata29@mail.example,travel,185000,approved,
+CL7089,Arjun Singh,9132594269,arjun63@mail.example,motor,259000,approved,
+CL7090,Arjun Patil,9134883549,ritu26@mail.example,travel,320500,pending documents,hospital bill
+CL7091,Vikram Iyer,9107259009,suresh21@mail.example,travel,265000,approved,
+CL7092,Kavya Joshi,9967115177,neha41@mail.example,motor,158500,approved,
+CL7093,Lata Sharma,9753668695,neha53@mail.example,travel,357000,under review,
+CL7094,Ritu Nair,9376689793,gopal16@mail.example,health,22000,pending documents,discharge summary
+CL7095,Lata Khan,9440414997,meena29@mail.example,motor,16500,rejected,
+CL7096,Vikram Nair,9937722000,neha58@mail.example,travel,294000,pending documents,hospital bill
+CL7097,Gopal Joshi,9314845933,meena96@mail.example,health,286500,under review,
+CL7098,Vikram Das,9626668614,suresh84@mail.example,travel,137000,pending documents,boarding pass
+CL7099,Lata Iyer,9250304601,neha85@mail.example,motor,187000,rejected,
+CL7100,Meena Khan,9179276232,anjali13@mail.example,motor,193500,pending documents,FIR copy
+CL7101,Vikram Nair,9892076981,imran90@mail.example,travel,187500,pending documents,boarding pass
+CL7102,Gopal Singh,9863370250,kavya20@mail.example,motor,275000,approved,
+CL7103,Farhan Iyer,9509028073,suresh94@mail.example,travel,360500,approved,
+CL7104,Neha Khan,9640815040,gopal68@mail.example,health,159500,under review,
+CL7105,Ritu Patil,9745594626,kavya84@mail.example,health,235500,approved,
+CL7106,Gopal Sharma,9817161382,suresh45@mail.example,motor,369500,approved,
+CL7107,Lata Joshi,9970950626,ritu75@mail.example,motor,243500,under review,
+CL7108,Ritu Joshi,9797449173,gopal24@mail.example,motor,113500,pending documents,FIR copy
+CL7109,Neha Sharma,9350196746,suresh70@mail.example,motor,117500,rejected,
+CL7110,Vikram Khan,9106071002,ritu49@mail.example,motor,242000,rejected,
+CL7111,Lata Reddy,9325816223,ritu89@mail.example,travel,302000,pending documents,boarding pass
+CL7112,Neha Joshi,9282425855,meena79@mail.example,motor,336000,pending documents,FIR copy
+CL7113,Ritu Sharma,9945930182,ritu11@mail.example,travel,186500,rejected,
+CL7114,Arjun Nair,9853794919,meena32@mail.example,health,204000,under review,
+CL7115,Meena Singh,9097888087,ritu95@mail.example,travel,133000,under review,
+CL7116,Arjun Patil,9905459009,ritu27@mail.example,health,176500,pending documents,pharmacy bills
+CL7117,Imran Nair,9580184898,meena91@mail.example,health,60500,pending documents,pharmacy bills
+CL7118,Kavya Reddy,9759746989,suresh65@mail.example,travel,325000,under review,
+CL7119,Anjali Sharma,9720120161,suresh42@mail.example,travel,90500,approved,
+CL7120,Anjali Iyer,9773087967,kavya50@mail.example,motor,11500,approved,
