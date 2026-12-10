@@ -46,7 +46,7 @@ By the end of this session, you will be able to:
 
 ### <span style="color:#2F7DDE">Why You Are Learning This Topic</span>
 
-Mr. Shetty in Mangaluru buys a wardrobe as a flat-pack kit. The hinges, shelves and screws come ready. He only follows the steps and fits the parts. Afterwards he opens every door and pulls every drawer. One drawer sticks, so he fixes it before filling it.
+Mr. Shetty in Mangaluru buys a wardrobe as a flat-pack kit. The hinges, shelves and screws come ready. Mr. Shetty only follows the steps and fits the parts. Afterwards, every door is opened and every drawer pulled. One drawer sticks, so it is fixed before anything goes in.
 
 <span style="color:#D9660B">**LangChain**</span> means a Python toolkit with ready parts for building AI agents.
 
@@ -96,7 +96,7 @@ There is no wrong first try. Keep your guesses for the session.
 Hint: Count the passes and divide by five.
 
 **2. What would you check first on the bottom drawer?**
-Hint: Think of the order he fitted the parts.
+Hint: Think of the order the parts were fitted.
 
 **3. What test would you add for a wardrobe used every day?**
 Hint: Think of what happens after a month of use.

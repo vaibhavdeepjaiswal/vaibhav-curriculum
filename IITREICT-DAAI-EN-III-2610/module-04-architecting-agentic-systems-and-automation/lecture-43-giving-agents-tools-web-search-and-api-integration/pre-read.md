@@ -46,7 +46,7 @@ By the end of this session, you will be able to:
 
 ### <span style="color:#2F7DDE">Why You Are Learning This Topic</span>
 
-Mr. Iyer from Madurai organises a group trip to Shirdi for 30 people. Before leaving, he checks the train status, the weather and a temple timing page. One website shows the weather for a different Shirdi road. Another page has an old timing. He calls the temple office to confirm before telling the group.
+Mr. Iyer from Madurai organises a group trip to Shirdi for 30 people. Before leaving, Mr. Iyer checks the train status, the weather and a temple timing page. One website shows the weather for a different Shirdi road. Another page has an old timing. A call to the temple office confirms the timing before telling the group.
 
 An <span style="color:#D9660B">**API**</span> means a web address that returns data for a program to read, such as a forecast.
 

@@ -46,7 +46,7 @@ By the end of this session, you will be able to:
 
 ### <span style="color:#2F7DDE">Why You Are Learning This Topic</span>
 
-Mrs. Rao in Vijayawada gets an electricity bill twice the usual amount. She phones her nephew Kiran. Kiran opens the power company's website. He checks the meter readings and compares them with last month. He finds a wrong reading and raises a complaint. Each step depends on what the last one showed.
+Mrs. Rao in Vijayawada gets an electricity bill twice the usual amount. Mrs. Rao phones a nephew, Kiran. Kiran opens the power company's website, checks the meter readings and compares them with last month. Kiran finds a wrong reading and raises a complaint. Each step depends on what the last one showed.
 
 An <span style="color:#D9660B">**AI agent**</span> means an AI that works in a loop: pick a step, use a tool, check, repeat.
 
@@ -93,11 +93,11 @@ There is no wrong first try. Keep your guesses for the session.
 **1. What would December's units be if it matched November?**
 Hint: Look at the units used in the two earlier months.
 
-**2. Which of Kiran's steps needed something outside his own head?**
+**2. Which of Kiran's steps needed something outside Kiran's own head?**
 Hint: Think of the website and the meter.
 
 **3. What did Kiran need to remember from one step to the next?**
-Hint: Think of the numbers he compared.
+Hint: Think of the numbers Kiran compared.
 
 ---
 
