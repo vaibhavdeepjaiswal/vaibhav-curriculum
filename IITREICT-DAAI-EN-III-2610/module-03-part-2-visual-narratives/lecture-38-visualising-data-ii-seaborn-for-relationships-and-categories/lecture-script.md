@@ -314,6 +314,7 @@ Annual Offer  members 68  renewed 35%  sessions/week 2.0
 **Question:** What does this print?
 
 ```python
+plt.figure()
 ax = sns.countplot(x=["A", "B", "A", "C", "A"])
 print([int(p.get_height()) for p in ax.patches])
 plt.close("all")
@@ -411,6 +412,7 @@ Choosing a chart for the question:
 **Question:** What does this print?
 
 ```python
+plt.figure()
 ax = sns.barplot(x=["A", "A", "B"], y=[1, 0, 1], errorbar=None)
 print([float(p.get_height()) for p in ax.patches])
 plt.close("all")
