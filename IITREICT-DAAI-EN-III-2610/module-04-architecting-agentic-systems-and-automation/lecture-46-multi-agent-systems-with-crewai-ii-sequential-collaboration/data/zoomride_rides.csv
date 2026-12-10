@@ -1,0 +1,121 @@
+ride_id,zone,hour,wait_min,cancelled,fare
+R3001,Koramangala,15,9,1,0
+R3002,Whitefield,15,10,0,109
+R3003,Indiranagar,10,6,0,109
+R3004,Electronic City,18,7,0,100
+R3005,Hebbal,20,4,0,86
+R3006,Koramangala,19,5,0,87
+R3007,Whitefield,9,14,1,0
+R3008,Indiranagar,8,4,0,100
+R3009,Electronic City,10,6,1,0
+R3010,Hebbal,10,4,0,95
+R3011,Koramangala,8,6,0,88
+R3012,Whitefield,13,8,1,0
+R3013,Indiranagar,18,7,0,107
+R3014,Electronic City,18,4,0,97
+R3015,Hebbal,19,7,0,160
+R3016,Koramangala,13,7,0,101
+R3017,Whitefield,20,9,0,108
+R3018,Indiranagar,20,6,0,116
+R3019,Electronic City,15,10,0,86
+R3020,Hebbal,18,6,0,111
+R3021,Koramangala,19,6,0,104
+R3022,Whitefield,18,13,0,117
+R3023,Indiranagar,10,5,0,70
+R3024,Electronic City,8,9,1,0
+R3025,Hebbal,15,6,0,62
+R3026,Koramangala,19,6,0,94
+R3027,Whitefield,13,9,0,100
+R3028,Indiranagar,10,4,0,93
+R3029,Electronic City,20,8,0,78
+R3030,Hebbal,8,2,1,0
+R3031,Koramangala,8,4,0,100
+R3032,Whitefield,19,12,1,0
+R3033,Indiranagar,8,4,0,71
+R3034,Electronic City,19,6,0,98
+R3035,Hebbal,15,8,0,96
+R3036,Koramangala,9,7,0,143
+R3037,Whitefield,13,6,0,137
+R3038,Indiranagar,8,7,0,104
+R3039,Electronic City,18,3,0,59
+R3040,Hebbal,15,4,0,75
+R3041,Koramangala,20,11,0,72
+R3042,Whitefield,13,5,0,114
+R3043,Indiranagar,13,3,0,123
+R3044,Electronic City,18,6,0,159
+R3045,Hebbal,8,7,0,80
+R3046,Koramangala,15,5,0,84
+R3047,Whitefield,10,6,0,72
+R3048,Indiranagar,10,9,1,0
+R3049,Electronic City,19,6,0,83
+R3050,Hebbal,20,3,0,101
+R3051,Koramangala,8,12,0,83
+R3052,Whitefield,15,3,0,42
+R3053,Indiranagar,15,9,0,97
+R3054,Electronic City,15,7,0,121
+R3055,Hebbal,20,4,0,100
+R3056,Koramangala,19,4,0,95
+R3057,Whitefield,15,9,0,62
+R3058,Indiranagar,9,7,0,105
+R3059,Electronic City,20,8,0,97
+R3060,Hebbal,9,3,0,146
+R3061,Koramangala,8,2,0,91
+R3062,Whitefield,19,11,0,74
+R3063,Indiranagar,19,7,0,124
+R3064,Electronic City,8,4,0,69
+R3065,Hebbal,19,5,0,140
+R3066,Koramangala,10,4,0,47
+R3067,Whitefield,19,15,1,0
+R3068,Indiranagar,10,4,0,105
+R3069,Electronic City,18,5,0,95
+R3070,Hebbal,19,10,0,127
+R3071,Koramangala,18,7,0,108
+R3072,Whitefield,13,8,0,117
+R3073,Indiranagar,19,5,0,53
+R3074,Electronic City,10,6,0,54
+R3075,Hebbal,8,11,0,71
+R3076,Koramangala,19,5,0,94
+R3077,Whitefield,8,14,0,105
+R3078,Indiranagar,8,4,0,100
+R3079,Electronic City,15,8,0,94
+R3080,Hebbal,19,6,0,125
+R3081,Koramangala,9,6,0,97
+R3082,Whitefield,20,8,0,110
+R3083,Indiranagar,9,6,0,85
+R3084,Electronic City,8,4,0,109
+R3085,Hebbal,19,7,0,77
+R3086,Koramangala,9,6,0,61
+R3087,Whitefield,19,13,1,0
+R3088,Indiranagar,9,6,0,99
+R3089,Electronic City,18,6,0,86
+R3090,Hebbal,8,7,0,106
+R3091,Koramangala,8,8,0,126
+R3092,Whitefield,20,5,0,72
+R3093,Indiranagar,20,3,0,84
+R3094,Electronic City,10,8,0,47
+R3095,Hebbal,19,3,0,103
+R3096,Koramangala,19,6,0,90
+R3097,Whitefield,19,11,1,0
+R3098,Indiranagar,18,5,0,112
+R3099,Electronic City,10,5,0,123
+R3100,Hebbal,8,5,0,75
+R3101,Koramangala,19,10,0,124
+R3102,Whitefield,10,8,0,67
+R3103,Indiranagar,20,4,0,134
+R3104,Electronic City,15,8,0,45
+R3105,Hebbal,10,4,0,109
+R3106,Koramangala,13,5,0,104
+R3107,Whitefield,18,16,0,68
+R3108,Indiranagar,13,8,0,124
+R3109,Electronic City,19,5,0,109
+R3110,Hebbal,19,4,0,109
+R3111,Koramangala,19,6,0,87
+R3112,Whitefield,9,15,0,101
+R3113,Indiranagar,9,6,0,77
+R3114,Electronic City,8,8,0,80
+R3115,Hebbal,18,8,0,106
+R3116,Koramangala,13,6,0,61
+R3117,Whitefield,8,15,0,61
+R3118,Indiranagar,10,7,0,110
+R3119,Electronic City,10,5,0,98
+R3120,Hebbal,13,6,0,84
